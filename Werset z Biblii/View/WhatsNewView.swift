@@ -15,15 +15,14 @@ struct WhatsNewView: View {
                     Text("Co nowego\nw Wersecie z Biblii")
                         .font(.largeTitle.bold())
                         .fixedSize(horizontal: false, vertical: true)
-                    Text("Twój spokojny czas z refleksją pozostaje. Oto nowe możliwości i sposób, w jaki z nich skorzystasz.")
+                    Text("Kolejne dni ze Słowem i osobistą refleksją. Przygotowaliśmy nowe rozważania na nadchodzące miesiące.")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
                 }
                 VStack(alignment: .leading, spacing: 24) {
-                    feature("Werset na ekranie głównym", icon: "square.grid.2x2", text: "Dodaj mały lub średni widżet, aby mieć dzisiejszy werset pod ręką. Dotknij go, aby otworzyć refleksję. Instrukcję znajdziesz w Ustawieniach → Werset na ekranie głównym.")
-                    feature("Wygodniejsze ulubione", icon: "heart", text: "Lista zapisanych refleksji jest czytelniejsza. Przesuń wybraną pozycję w lewo, aby usunąć ją bez otwierania danego dnia.")
-                    feature("Lepsze zdjęcia refleksji", icon: "square.and.arrow.up", text: "Wybierz Udostępnij zdjęcie → TikTok 9:16. Czcionka samej refleksji dopasuje się do wybranego tła, zachowując stałe marginesy, datę i werset.")
-                    feature("Codziennie inne tło", icon: "photo.on.rectangle.angled", text: "Poprawiliśmy zmianę motywu po ponownym uruchomieniu aplikacji. Widżety również korzystają z wybranych teł i ustawionej kategorii.")
+                    feature("212 nowych rozważań", icon: "book.closed", text: "Dodaliśmy codzienne wersety i refleksje od 1 grudnia 2026 do 30 czerwca 2027, w znanym Ci, osobistym tonie zapraszającym do bliskości z Jezusem.")
+                    feature("Nowe słowo każdego dnia", icon: "calendar", text: "Otwórz aplikację, aby przeczytać rozważanie na dziś. Kolejne wpisy odsłaniają się w swoim dniu — także w widżecie na ekranie głównym.")
+                    feature("Twoje ulubione zostają", icon: "heart", text: "Dotychczasowe rozważania i zapisane ulubione pozostają bez zmian. Do nowych refleksji również możesz wracać i udostępniać je jako zdjęcie.")
                 }
                 Text("Wersja \(updates.version)")
                     .font(.caption)

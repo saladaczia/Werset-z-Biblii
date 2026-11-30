@@ -3571,6 +3571,1277 @@
                              "message": "Kończy się listopad. Zostaw za sobą to, czego nie musisz już nieść, i zachowaj to, czego nauczyło się twoje serce. Przed tobą kolejny czas, kolejne spotkania i kolejne możliwości kochania. Nie musisz wiedzieć, co dokładnie przyniosą następne dni. Wystarczy, że każdego z nich będziesz gotowy zrobić kolejny krok ze Mną.",
                              "verse": "Chodźcie, postępujmy w światłości Pańskiej!",
                              "reference": "Iz 2,5"
-                           }
- ]
- 
+                           },
+    {
+        "date": "1 grudnia",
+        "message": "Przygotuj Mi miejsce w swoim sercu. Nie proszę o doskonałość ani o wielkie obietnice. Pragnę spotkać ciebie — takiego, jaki jesteś dzisiaj. Odsuń na chwilę to, co zagłusza twoją tęsknotę. Jestem blisko. Pozwól Mi wejść w ten grudzień razem z tobą.",
+        "verse": "Przygotujcie drogę Panu.",
+        "reference": "Mt 3,3"
+    },
+    {
+        "date": "2 grudnia",
+        "message": "Znam pragnienia, których nie umiesz wypowiedzieć. Widzę, jak szukasz miłości tam, gdzie otrzymujesz tylko chwilę uwagi. Przyjdź do Mnie ze swoim głodem serca. Nie zawstydzę cię nim. Usiądź przy Mnie i pozwól, abym przypomniał ci, że jesteś kochany.",
+        "verse": "Dusza moja tęskni za Panem.",
+        "reference": "Ps 42,2"
+    },
+    {
+        "date": "3 grudnia",
+        "message": "Zatrzymaj się, Moje dziecko. Nie każda sprawa, która cię woła, jest ważniejsza od pokoju twojego serca. Oddaj Mi swój pośpiech i to, czego boisz się nie zdążyć. Będę z tobą także wtedy, gdy zwolnisz. Mojej bliskości nie trzeba zdobywać biegiem.",
+        "verse": "W ciszy i zaufaniu leży wasza siła.",
+        "reference": "Iz 30,15"
+    },
+    {
+        "date": "4 grudnia",
+        "message": "Dzisiaj możesz spotkać Mnie w kimś, kto stoi na uboczu. Nie odwracaj wzroku tylko dlatego, że nie wiesz, co powiedzieć. Ofiaruj mu chwilę swojej obecności. Gdy robisz miejsce dla człowieka, którego pominięto, otwierasz również drzwi dla Mnie.",
+        "verse": "Byłem głodny, a daliście Mi jeść.",
+        "reference": "Mt 25,35"
+    },
+    {
+        "date": "5 grudnia",
+        "message": "Pamiętasz słowo, które kiedyś podniosło cię z przygnębienia? Dziś pozwól Mi podobnie posłużyć się twoim głosem. Powiedz komuś o dobru, które w nim widzisz. Nie odkładaj czułości na szczególny dzień. Serce spragnione miłości potrzebuje jej właśnie teraz.",
+        "verse": "Jak złote jabłka na sprzętach ze srebra jest słowo mówione w czasie właściwym.",
+        "reference": "Prz 25,11"
+    },
+    {
+        "date": "6 grudnia",
+        "message": "Nie patrzę na cenę twojego daru. Patrzę na miłość, z którą go przygotowujesz. Czasem najwięcej dajesz, gdy po prostu zostajesz obok. Ofiaruj dziś to, co prawdziwe. W Moich oczach mały gest płynący z serca nie jest nigdy mały.",
+        "verse": "Niech nie wie lewa ręka, co czyni prawa.",
+        "reference": "Mt 6,3"
+    },
+    {
+        "date": "7 grudnia",
+        "message": "Wiem, jak trudno ci czekać. Chciałbyś już zobaczyć odpowiedź i upewnić się, że twoja modlitwa nie zginęła w ciszy. Ja słyszę cię również wtedy, gdy niczego jeszcze nie rozumiesz. Pozostań przy Mnie. Nie musisz sam podtrzymywać całej swojej nadziei.",
+        "verse": "Rolnik czeka wytrwale na cenny plon ziemi.",
+        "reference": "Jk 5,7"
+    },
+    {
+        "date": "8 grudnia",
+        "message": "Przynieś Mi swoje niepewne „tak”. Nie oczekuję, że poznasz całą drogę, zanim zrobisz pierwszy krok. Znam twoje obawy i nie gardzę nimi. Ucz się powierzać Mi to, czego jeszcze nie widzisz. Będę ci towarzyszył również w pytaniach.",
+        "verse": "Oto Ja służebnica Pańska, niech Mi się stanie według słowa Twego.",
+        "reference": "Łk 1,38"
+    },
+    {
+        "date": "9 grudnia",
+        "message": "Widzę tęsknotę, która wraca do ciebie wraz ze świątecznymi światłami. Nie każę ci jej ukrywać ani uśmiechać się na siłę. Przynieś Mi imię człowieka, którego brakuje. Pozostań przy Mnie ze swoimi łzami. Twoja miłość i twój ból mają miejsce w Moim Sercu.",
+        "verse": "On uleczył złamanych na duchu.",
+        "reference": "Ps 147,3"
+    },
+    {
+        "date": "10 grudnia",
+        "message": "Wśród przygotowań nie zapomnij, że pragnę spotkać ciebie. Nie tylko twoją pracowitość, piękny stół i wszystko, co zdołałeś zrobić. Usiądź na chwilę przy Mnie. Pozwól sobie przyjąć miłość, zanim znów pobiegniesz troszczyć się o innych.",
+        "verse": "Marta, troszczysz się i niepokoisz o wiele.",
+        "reference": "Łk 10,41"
+    },
+    {
+        "date": "11 grudnia",
+        "message": "Posłuchaj dziś kogoś tak, jak Ja słucham ciebie — bez zniecierpliwienia, że wraca do tej samej sprawy. Może pod znaną opowieścią ukrywa się samotność. Nie spiesz się. Twoja uwaga może stać się miejscem, w którym ten człowiek poczuje, że nadal jest ważny.",
+        "verse": "Każdy człowiek winien być chętny do słuchania, nieskory do mówienia, nieskory do gniewu.",
+        "reference": "Jk 1,19"
+    },
+    {
+        "date": "12 grudnia",
+        "message": "Nie oddawaj swojego serca złości tylko dlatego, że ktoś potraktował cię źle. Przynieś Mi ranę, zanim zamienisz ją w słowa, które zranią dalej. Pomogę ci szukać prawdy bez odwetu. Możesz chronić siebie i nie przestawać wybierać dobra.",
+        "verse": "Nie daj się zwyciężyć złu, ale zło dobrem zwyciężaj.",
+        "reference": "Rz 12,21"
+    },
+    {
+        "date": "13 grudnia",
+        "message": "Kiedy wokół ciebie robi się ciemno, nie szukaj od razu światła na całą drogę. Spójrz na Mnie. Chcę być blisko twojego następnego kroku. Nawet najmniejszy promień nadziei ma znaczenie. Nie pozwól, by noc przekonała cię, że światło już nie istnieje.",
+        "verse": "Naród kroczący w ciemnościach ujrzał światłość wielką.",
+        "reference": "Iz 9,1"
+    },
+    {
+        "date": "14 grudnia",
+        "message": "Nie porównuj tego, co możesz ofiarować, z darami innych. Znam twoje możliwości i cenę twojego wysiłku. Daj z miłości, nie z lęku, że jesteś niewystarczający. Nie potrzebuję twojego nadmiaru. Pragnę serca, które potrafi dzielić się dobrem.",
+        "verse": "Kto sieje obficie, obficie też zbierać będzie.",
+        "reference": "2 Kor 9,6"
+    },
+    {
+        "date": "15 grudnia",
+        "message": "Weź dziś ze sobą jedno Moje słowo. Niech wraca do ciebie pośród obowiązków, gdy zacznie brakować pokoju. Nie musisz od razu rozumieć całego Pisma. Pozwól, aby to jedno zdanie zbliżyło cię do Mnie. Od małego światła zaczyna się widzenie drogi.",
+        "verse": "Twoje słowo jest lampą dla moich stóp.",
+        "reference": "Ps 119,105"
+    },
+    {
+        "date": "16 grudnia",
+        "message": "Zanim osądzisz czyjeś serce, przypomnij sobie, jak wiele razy sam potrzebowałeś zrozumienia. Ja widzę więcej niż chwilę, w której człowiek upadł. Ucz się patrzeć razem ze Mną. Nazywaj zło, ale nie odbieraj nikomu nadziei na powrót.",
+        "verse": "Przebaczajcie, a będzie wam przebaczone.",
+        "reference": "Łk 6,37"
+    },
+    {
+        "date": "17 grudnia",
+        "message": "Nie szukaj pięknych słów, gdy jesteś zbyt zmęczony, aby je znaleźć. Powiedz Mi tylko: jestem. Ja nie potrzebuję twojego występu. Pragnę twojej obecności. Nawet westchnienie może być modlitwą, gdy przynosisz je do Mnie ze szczerym sercem.",
+        "verse": "Ojciec wasz wie, czego wam potrzeba.",
+        "reference": "Mt 6,8"
+    },
+    {
+        "date": "18 grudnia",
+        "message": "Dostrzegam dobro, które w tobie jeszcze ledwo się tli. Nie odwracam się od niego dlatego, że płomień jest mały. Tak samo spójrz dziś na kogoś, kto nieporadnie próbuje się zmienić. Nie gaś jego odwagi. Podtrzymaj ją cierpliwym słowem.",
+        "verse": "On nie złamie trzciny nadłamanej.",
+        "reference": "Iz 42,3"
+    },
+    {
+        "date": "19 grudnia",
+        "message": "Oddaj Mi lęk przed spotkaniem, które może otworzyć dawne rany. Nie proszę cię o udawanie, że nic się nie stało. Proś Mnie o serce wolne od zemsty i o odwagę mądrych granic. Jestem z tobą również w trudnych rozmowach.",
+        "verse": "Błogosławieni, którzy trwają w pokoju.",
+        "reference": "Mt 5,9"
+    },
+    {
+        "date": "20 grudnia",
+        "message": "Nie zamykaj nadziei w jednym scenariuszu. Moja obecność nie znika, kiedy dzień układa się inaczej, niż chciałeś. Zostań blisko Mnie także pośród zmian. Nie obiecuję ci życia bez niespodzianek. Zapraszam cię do zaufania, które nie musi wszystkiego kontrolować.",
+        "verse": "Błogosławiona, która uwierzyła.",
+        "reference": "Łk 1,45"
+    },
+    {
+        "date": "21 grudnia",
+        "message": "Gdy mówisz, że Mnie kochasz, rozejrzyj się za człowiekiem potrzebującym twojej troski. Może czeka niedaleko, zmęczony i niezauważony. Pozwól, aby twoja miłość stała się czynem. Niech twoje dłonie przyniosą komuś odrobinę ciepła, którego sam szukasz w Mojej bliskości.",
+        "verse": "Nie miłujmy słowem, ale czynem i prawdą.",
+        "reference": "1 J 3,18"
+    },
+    {
+        "date": "22 grudnia",
+        "message": "Nie musisz wypełniać każdej ciszy. Jestem przy tobie również wtedy, gdy niczego nie opowiadasz i o nic nie prosisz. Odpocznij przez chwilę w Mojej obecności. Twoje serce nie zostało stworzone wyłącznie do dźwigania obowiązków. Zostało stworzone także do przyjmowania miłości.",
+        "verse": "Niespokojne jest serce nasze, dopóki nie spocznie w Tobie.",
+        "reference": "Ps 62,2"
+    },
+    {
+        "date": "23 grudnia",
+        "message": "Stoję blisko drzwi twojego serca. Nie czekam, aż ukryjesz wszystko, czego się wstydzisz. Chcę wejść właśnie tam, gdzie potrzebujesz miłosierdzia. Otwórz Mi prawdę o sobie. Nie przynoszę pogardy. Przychodzę, abyś nie pozostawał sam ze swoim zagubieniem.",
+        "verse": "Oto stoję u drzwi i kołaczę.",
+        "reference": "Ap 3,20"
+    },
+    {
+        "date": "24 grudnia",
+        "message": "Dziś wypatrujesz Mnie w betlejemskiej ciszy. Pamiętaj, że przychodzę także do twojego nieidealnego domu i zmęczonego serca. Nie musisz przygotować bezbłędnych świąt, aby Mnie przyjąć. Zrób miejsce miłości. Tam, gdzie szczerze otwierasz serce, mogę być blisko.",
+        "verse": "Oto zwiastuję wam radość wielką.",
+        "reference": "Łk 2,10"
+    },
+    {
+        "date": "25 grudnia",
+        "message": "Przyszedłem do was tak blisko, że można było wziąć Mnie na ręce. Nie chciałem pozostać dalekim Bogiem, którego się tylko obawiasz. Dziś spójrz na Mnie w prostocie Bożego Narodzenia. Pozwól, abym przypomniał ci, jak bardzo pragnę być obecny w twoim życiu.",
+        "verse": "Słowo stało się ciałem i zamieszkało wśród nas.",
+        "reference": "J 1,14"
+    },
+    {
+        "date": "26 grudnia",
+        "message": "Nie zostawiaj miłości przy świątecznym stole. Zabierz ją do kuchni, do zmęczonej osoby, do telefonu, na który ktoś czeka. W tych zwyczajnych gestach także możesz Mi służyć. Świętowanie staje się pełniejsze, gdy otrzymaną dobroć niesiesz człowiekowi obok.",
+        "verse": "Cokolwiek uczyniliście jednemu z tych braci moich najmniejszych, Mnieście uczynili.",
+        "reference": "Mt 25,40"
+    },
+    {
+        "date": "27 grudnia",
+        "message": "Przybliż się do Mnie bez pośpiechu. Nie musisz dzisiaj niczego wyjaśniać ani zasługiwać na chwilę spokoju. Chcę, abyś poznał bliskość, w której możesz być sobą. Pozostań przez chwilę. Miłość nie zawsze potrzebuje słów; czasem wystarczy, że jesteśmy razem.",
+        "verse": "Uczeń, którego Jezus miłował.",
+        "reference": "J 13,23"
+    },
+    {
+        "date": "28 grudnia",
+        "message": "Znam imiona, które wypowiadasz ze łzami. Nie proszę, abyś przestał tęsknić. Przynieś Mi swoją pamięć, wdzięczność i wszystko, czego nie zdążyłeś powiedzieć. Nie musisz sam szukać słów pocieszenia. Możesz oprzeć swoje zranione serce na Mojej obecności.",
+        "verse": "Bóg otrze z ich oczu wszelką łzę.",
+        "reference": "Ap 21,4"
+    },
+    {
+        "date": "29 grudnia",
+        "message": "Spójrz na mijający rok razem ze Mną. Nie zatrzymuj wzroku wyłącznie na porażkach. Przypomnij sobie dobro, które otrzymałeś, i chwile, w których mimo zmęczenia wybierałeś miłość. Widzę je. Żaden taki krok nie jest dla Mnie bez znaczenia.",
+        "verse": "Błogosław, duszo moja, Pana i nie zapominaj o wszystkich Jego dobrodziejstwach.",
+        "reference": "Ps 103,2"
+    },
+    {
+        "date": "30 grudnia",
+        "message": "To, co się wydarzyło, nie musi zamknąć twojej drogi. Przynieś Mi winę, której żałujesz, i strach przed kolejną próbą. Nie zatrzymuj się na samym oskarżaniu siebie. Przyjmij Moje zaproszenie do powrotu. Jeszcze możesz kochać, naprawiać i zaczynać od nowa.",
+        "verse": "Zapominając o tym, co za mną, a wytężając siły ku temu, co przede mną.",
+        "reference": "Flp 3,13"
+    },
+    {
+        "date": "31 grudnia",
+        "message": "Oddaj Mi ten rok — nie tylko jego dobre chwile. Przynieś także sprawy niedokończone i łzy, których nikt nie widział. Nie musisz przekraczać progu jutra z całym ciężarem wczoraj. Weź Moją dłoń. Chcę, abyśmy szli dalej razem.",
+        "verse": "Naucz nas liczyć dni nasze, abyśmy osiągnęli mądrość serca.",
+        "reference": "Ps 90,12"
+    },
+    {
+        "date": "1 stycznia",
+        "message": "Rozpocznij ten rok ze Mną. Nie obiecuj, że już nigdy nie upadniesz. Powiedz raczej, że chcesz wracać do Mojej miłości. Nie potrzebuję nowej maski ani doskonałego planu. Pragnę twojego serca. Każdy dzień może stać się miejscem naszego spotkania.",
+        "verse": "Oto czynię wszystko nowe.",
+        "reference": "Ap 21,5"
+    },
+    {
+        "date": "2 stycznia",
+        "message": "Widzę twoją wierność w małych rzeczach. Dotrzymane słowo, cicha pomoc, uczciwie wykonana praca — to również droga do Mnie. Nie gardź zwyczajnością swojego dnia. Właśnie w niej możesz uczyć się miłości, która nie szuka oklasków, lecz dobra drugiego człowieka.",
+        "verse": "Wierny w małym i w wielkim jest wierny.",
+        "reference": "Łk 16,10"
+    },
+    {
+        "date": "3 stycznia",
+        "message": "Układasz plany, a Ja znam także pytania ukryte między nimi. Zaproś Mnie do swoich pragnień. Nie bój się, jeśli droga będzie wymagała zmiany kierunku. Nie zostawiam cię na zakręcie. Możesz rozważać, szukać i pytać, pozostając blisko Mojego Serca.",
+        "verse": "Serce człowieka obmyśla drogę, lecz Pan kieruje jego krokami.",
+        "reference": "Prz 16,9"
+    },
+    {
+        "date": "4 stycznia",
+        "message": "Przyjdź odpocząć. Znam twoje pragnienie, aby nikogo nie zawieść, i zmęczenie, którego nie chcesz przyznać. Nie kocham cię za liczbę wykonanych zadań. Jesteś Mi drogi także wtedy, gdy odkładasz pracę. Pozwól sobie przyjąć troskę, którą tak chętnie dajesz innym.",
+        "verse": "Przyjdźcie osobno na pustkowie i wypocznijcie nieco.",
+        "reference": "Mk 6,31"
+    },
+    {
+        "date": "5 stycznia",
+        "message": "Gdy nie wiesz, którą drogę wybrać, nie uciekaj ode Mnie w sam lęk. Opowiedz Mi o swoich możliwościach i wątpliwościach. Szukaj tego, co prowadzi ku prawdzie i miłości. Nie potrzebujesz natychmiast znać całej odpowiedzi, aby zacząć rozeznawać ją ze Mną.",
+        "verse": "Ukaż mi, Panie, Twoją drogę, naucz mnie Twoich ścieżek.",
+        "reference": "Ps 25,4"
+    },
+    {
+        "date": "6 stycznia",
+        "message": "Mędrcy przynieśli Mi swoje dary, ale najpierw wyruszyli w drogę. Ty również możesz Mnie szukać, choć nie wszystko rozumiesz. Nie zatrzymuj się z obawy, że masz za mało do ofiarowania. Twoja szczera tęsknota jest Mi bliższa niż dar bez obecności serca.",
+        "verse": "Ujrzeli Dziecię z Matką Jego.",
+        "reference": "Mt 2,11"
+    },
+    {
+        "date": "7 stycznia",
+        "message": "Wracasz do obowiązków, ale nie wracasz tam sam. Jestem z tobą przy zwyczajnej pracy i wśród ludzi, których spotykasz codziennie. Pozwól Mi kochać ich także przez twoją cierpliwość. Nawet rutyna może stać się modlitwą, jeśli przynosisz do niej serce.",
+        "verse": "Cokolwiek czynicie, z serca czyńcie dla Pana.",
+        "reference": "Kol 3,23"
+    },
+    {
+        "date": "8 stycznia",
+        "message": "Kiedy patrzysz na innych, łatwo zapominasz, jak Ja patrzę na ciebie. Nie jesteś dla Mnie przegraną wersją czyjegoś życia. Znam twoją drogę, wysiłek i niewidoczne zwycięstwa. Podnieś wzrok ku Mnie. Nie musisz nikogo wyprzedzać, aby być umiłowanym.",
+        "verse": "Pan patrzy na serce.",
+        "reference": "1 Sm 16,7"
+    },
+    {
+        "date": "9 stycznia",
+        "message": "Możesz przyznać przede Mną, że nie wiesz. Nie tracisz przez to wartości. Chcę prowadzić cię ku mądrości, nie ku pozorom nieomylności. Ucz się pytać i przyjmować pomoc. Pokorne serce ma miejsce na światło, którego nie potrafiło odnaleźć samo.",
+        "verse": "Jeśli komuś z was brakuje mądrości, niech prosi Boga.",
+        "reference": "Jk 1,5"
+    },
+    {
+        "date": "10 stycznia",
+        "message": "Nie musisz być nieustannie potrzebny, aby zasługiwać na miłość. Ja pragnę ciebie, nie tylko tego, co potrafisz zrobić. Zostań przez chwilę przy tej prawdzie. Pozwól komuś zatroszczyć się o ciebie. Przyjmowanie dobroci również może być aktem zaufania.",
+        "verse": "Trwajcie w miłości mojej.",
+        "reference": "J 15,9"
+    },
+    {
+        "date": "11 stycznia",
+        "message": "Wybierz prawdę, nawet gdy obiecuje mniej wygody niż wymówka. Nie jesteś sam w lęku przed przyznaniem się do błędu. Możesz przyjść do Mnie po odwagę. Nie chcę więzić cię w pozorach. Pragnę serca, które nie musi się ukrywać.",
+        "verse": "Człowiek uczciwy chodzi bezpiecznie.",
+        "reference": "Prz 10,9"
+    },
+    {
+        "date": "12 stycznia",
+        "message": "Nie proszę cię, abyś uniósł wszystkie ciężary świata. Rozejrzyj się za tym, w którym możesz dziś pomóc. Może ktoś czeka na prosty gest albo chwilę słuchania. Gdy niesiesz z miłością część jego trudu, stajesz się bliski Mojemu Sercu.",
+        "verse": "Jeden drugiego brzemiona noście.",
+        "reference": "Ga 6,2"
+    },
+    {
+        "date": "13 stycznia",
+        "message": "Nie próbuj przeżyć całego roku w jednym dniu. Znam twoje troski o jutro, lecz dziś także czeka na ciebie życie. Oddaj Mi to, czego nie możesz jeszcze rozwiązać. Zrób najbliższy dobry krok. Chcę spotkać cię tutaj, nie dopiero w wyobrażonej przyszłości.",
+        "verse": "Nie troszczcie się więc o jutro, bo jutrzejszy dzień sam o siebie troszczyć się będzie.",
+        "reference": "Mt 6,34"
+    },
+    {
+        "date": "14 stycznia",
+        "message": "Nie przyjmuj każdego oskarżenia w swoim sercu jak wyroku. To, że popełniłeś błąd, nie znaczy, że jesteś bezwartościowy. Ja znam o tobie więcej niż twoje najciemniejsze myśli. Przynieś Mi je. Ucz się rozpoznawać prawdę, która prowadzi do powrotu, a nie do rozpaczy.",
+        "verse": "Prawda was wyzwoli.",
+        "reference": "J 8,32"
+    },
+    {
+        "date": "15 stycznia",
+        "message": "Kiedy przepraszasz, nie bój się stanąć w prawdzie bez obronnej maski. Ja nie odwracam się od skruszonego serca. Pomogę ci szukać odwagi do naprawy. Nie żądaj od zranionego człowieka, aby natychmiast zapomniał. Pozwól, by twoja miłość stała się cierpliwa.",
+        "verse": "Przebaczajcie sobie nawzajem, jak i Bóg wam przebaczył.",
+        "reference": "Ef 4,32"
+    },
+    {
+        "date": "16 stycznia",
+        "message": "Zatrzymaj się przy pięknie, które dziś mijasz. Nie wszystko musi służyć zadaniu, aby było warte uwagi. Pozwól swojemu sercu zachwycić się prostotą stworzenia. W takiej chwili także możesz zwrócić się ku Mnie — bez wielkich słów, z cichą wdzięcznością.",
+        "verse": "Niebiosa głoszą chwałę Boga.",
+        "reference": "Ps 19,2"
+    },
+    {
+        "date": "17 stycznia",
+        "message": "Znam twoje zniecierpliwienie, gdy bliski człowiek znów robi coś inaczej niż ty. Przypomnij sobie wtedy Moją cierpliwość wobec ciebie. Miłość nie potrzebuje wszystkiego kontrolować. Zostaw drugiemu miejsce na jego tempo. Nie każda różnica musi stać się powodem oddalenia.",
+        "verse": "Miłość jest cierpliwa.",
+        "reference": "1 Kor 13,4"
+    },
+    {
+        "date": "18 stycznia",
+        "message": "Wracaj do Mnie także w środku zwykłego dnia. Nie czekam wyłącznie na chwilę, gdy zapadnie cisza i wszystko uporządkujesz. Krótkie westchnienie może otworzyć serce. Powiedz Mi, czym żyjesz. Pragnę być obecny w twojej codzienności, nie tylko na jej obrzeżach.",
+        "verse": "Nieustannie się módlcie.",
+        "reference": "1 Tes 5,17"
+    },
+    {
+        "date": "19 stycznia",
+        "message": "Słyszysz w sercu wezwanie do naprawienia tego, co zaniedbałeś. Nie zagłuszaj go kolejnym „później”. Przynieś Mi opór i lęk. Nie proszę o doskonały gest, lecz o szczery początek. Dobro, które rozpoznajesz, potrzebuje dziś także twojej odpowiedzi.",
+        "verse": "Kto umie dobrze czynić, a nie czyni, grzeszy.",
+        "reference": "Jk 4,17"
+    },
+    {
+        "date": "20 stycznia",
+        "message": "Wiem, że dzisiaj masz mniej siły. Nie mierzę twojej miłości wydajnością. Przyjdź do Mnie z tym dniem takim, jaki jest, i przyjmij prawo do odpoczynku. Nie musisz udowadniać swojej wartości wyczerpaniem. Twoja słabość nie sprawia, że jesteś Mi mniej drogi.",
+        "verse": "Pan daje moc zmęczonemu.",
+        "reference": "Iz 40,29"
+    },
+    {
+        "date": "21 stycznia",
+        "message": "Przypomnij sobie dłonie, które pomagały ci wzrastać. Nie wszystko zawdzięczasz własnej sile. Podziękuj za dobro otrzymane od ludzi, nawet jeśli nie możesz już powiedzieć im tego osobiście. Przynieś Mi ich imiona. Wdzięczne serce potrafi rozpoznać miłość także w dawno minionym dniu.",
+        "verse": "Błogosław, duszo moja, Pana i nie zapominaj o wszystkich Jego dobrodziejstwach.",
+        "reference": "Ps 103,2"
+    },
+    {
+        "date": "22 stycznia",
+        "message": "Nie zamykaj się w przekonaniu, że musisz poradzić sobie sam. Ja nie stworzyłem cię do samotnego dźwigania wszystkiego. Pozwól innym podejść bliżej. Możesz przyjąć pomoc bez wstydu. Twoje zaufanie bywa początkiem dobra, którego w pojedynkę nie potrafiłbyś zbudować.",
+        "verse": "Lepiej jest dwom niż jednemu.",
+        "reference": "Koh 4,9"
+    },
+    {
+        "date": "23 stycznia",
+        "message": "Pamiętam twoją drogę powrotu. Dlatego proszę: nie zamykaj jej przed człowiekiem, który teraz się potknął. Możesz wymagać prawdy i odpowiedzialności, nie odbierając nadziei. Ucz się Mojego miłosierdzia. Ono nie nazywa zła dobrem, lecz nie przestaje szukać zagubionego.",
+        "verse": "Błogosławieni miłosierni, albowiem oni miłosierdzia dostąpią.",
+        "reference": "Mt 5,7"
+    },
+    {
+        "date": "24 stycznia",
+        "message": "Nie oddawaj pokoju serca rzeczom, które obiecują, że dopiero z nimi będziesz szczęśliwy. Spójrz na dobro, które już jest obok ciebie. Przyjdź do Mnie ze swoim pragnieniem pełni. Nie musisz zagłuszać każdego braku kolejnym przedmiotem, aby poczuć się kimś ważnym.",
+        "verse": "Wielkim zyskiem jest pobożność wraz z poprzestawaniem na tym, co wystarczy.",
+        "reference": "1 Tm 6,6"
+    },
+    {
+        "date": "25 stycznia",
+        "message": "Patrz na Mnie, gdy porównywanie odbiera ci radość. Nie prowadzę wszystkich tą samą drogą. Twoje zadanie nie staje się mniej cenne dlatego, że ktoś inny jest bardziej widoczny. Zaufaj Mi ze swoim życiem. W nim również jest miejsce na miłość, której nikt za ciebie nie ofiaruje.",
+        "verse": "Pójdź za Mną.",
+        "reference": "J 21,22"
+    },
+    {
+        "date": "26 stycznia",
+        "message": "Przynieś Mi słowa, które trudno ci wypowiedzieć. Chcę uczyć cię prawdy bez okrucieństwa i łagodności bez udawania. Nie musisz wybierać między ranieniem a milczeniem o tym, co ważne. Pozwól, by miłość pomogła ci znaleźć sposób dotarcia do drugiego serca.",
+        "verse": "Żyjąc prawdziwie w miłości, sprawmy, by wszystko rosło ku Temu, który jest Głową – ku Chrystusowi.",
+        "reference": "Ef 4,15"
+    },
+    {
+        "date": "27 stycznia",
+        "message": "Znam to miejsce w tobie, którego najbardziej się wstydzisz. Nie dlatego się zbliżam, żeby cię upokorzyć. Przychodzę z miłosierdziem. Nie chowaj przede Mną swojej prawdy. To, co odsłaniasz w szczerości, może stać się początkiem uzdrowienia i nowej drogi.",
+        "verse": "Przenikasz i znasz mnie, Panie.",
+        "reference": "Ps 139,1"
+    },
+    {
+        "date": "28 stycznia",
+        "message": "Znów upadłeś i chciałbyś odwrócić ode Mnie twarz. A Ja nadal zapraszam cię do powrotu. Podnieś się, przyjmij potrzebną pomoc, spróbuj zrozumieć swój błąd. Nie nazywaj końcem tego, co może stać się kolejną lekcją zaufania do Mojej łaski.",
+        "verse": "Sprawiedliwy siedem razy upada, ale znów się podnosi.",
+        "reference": "Prz 24,16"
+    },
+    {
+        "date": "29 stycznia",
+        "message": "Cudze szczęście nie odbiera ci Mojej miłości. Nie musisz chronić swojego serca zazdrością. Pozwól sobie ucieszyć się dobrem drugiego człowieka. Ja widzę również twoje oczekiwanie i niespełnione pragnienia. Przynieś je do Mnie, zamiast zamieniać je w niechęć wobec innych.",
+        "verse": "Płaczcie z płaczącymi.",
+        "reference": "Rz 12,15"
+    },
+    {
+        "date": "30 stycznia",
+        "message": "Bądź dziś naprawdę obecny. Nie tylko ciałem, lecz także sercem, które potrafi słuchać. Takiej bliskości uczę cię w naszym spotkaniu. Nie musisz zrobić wszystkiego naraz. Jedna chwila ofiarowana z miłością może znaczyć więcej niż wiele gestów wykonanych bez uwagi.",
+        "verse": "Maria obrała najlepszą cząstkę.",
+        "reference": "Łk 10,42"
+    },
+    {
+        "date": "31 stycznia",
+        "message": "Widziałem twoje małe początki w tym miesiącu. Nie gardzę nimi, nawet jeśli nie wszystko udało się utrzymać. Wróć do dobra, które rozpoznałeś, i pozwól mu dojrzewać. Nie musisz wzrastać samą siłą postanowienia. Przynoś Mi każdego dnia także swoją potrzebę łaski.",
+        "verse": "Ten, który rozpoczął w was dobre dzieło, dokończy je.",
+        "reference": "Flp 1,6"
+    },
+    {
+        "date": "1 lutego",
+        "message": "Nie czekaj na wielkie uczucie, aby odpowiedzieć na Moją miłość. Możesz wybrać dobro także w zwyczajnym, trudnym poranku. Widzę twój wysiłek, gdy jesteś cierpliwy mimo zmęczenia. Taka miłość nie jest mniej prawdziwa. Czasem właśnie w niej twoje serce najbardziej zbliża się do Mojego.",
+        "verse": "Ufaj Panu i czyń dobro.",
+        "reference": "Ps 37,3"
+    },
+    {
+        "date": "2 lutego",
+        "message": "Pozwól Mojemu światłu dotknąć również tego, czego nie chcesz oglądać w sobie. Nie przychodzę, aby pozostawić cię we wstydzie. Chcę prowadzić cię ku wolności. Nie musisz od razu naprawić wszystkiego. Zacznij od szczerego spojrzenia ze Mną na jedną trudną sprawę.",
+        "verse": "Światłość w ciemności świeci i ciemność jej nie ogarnęła.",
+        "reference": "J 1,5"
+    },
+    {
+        "date": "3 lutego",
+        "message": "Nie wiesz, ile może znaczyć twoja dobroć dla człowieka spotkanego przelotnie. Ja znam także jego ukryty ciężar. Bądź łagodny. Zostaw mu więcej pokoju, niż zastałeś. Niekiedy przez najprostszy gest możesz przypomnieć komuś, że świat nie jest całkiem pozbawiony miłości.",
+        "verse": "Kielich wody nie pójdzie w zapomnienie.",
+        "reference": "Mt 10,42"
+    },
+    {
+        "date": "4 lutego",
+        "message": "Przynieś Mi swój niepokój, nawet jeśli nie potrafisz go nazwać. Nie musisz najpierw uporządkować wszystkich uczuć, abym chciał być przy tobie. Zostań przez chwilę. Ja słyszę także to, co zatrzymuje się w gardle i nie potrafi zamienić się w modlitwę.",
+        "verse": "Zlej przed Nim swoje serce.",
+        "reference": "Ps 62,9"
+    },
+    {
+        "date": "5 lutego",
+        "message": "Wiem, że przebaczenie bywa drogą, a nie jednym zdaniem. Nie każę ci udawać, że rana nie boli. Przynieś Mi ją tyle razy, ile potrzebujesz. Proś o wolność od odwetu, zachowując potrzebne granice. Nie jesteś sam w uczeniu się miłosierdzia.",
+        "verse": "Przebaczajcie sobie nawzajem.",
+        "reference": "Kol 3,13"
+    },
+    {
+        "date": "6 lutego",
+        "message": "Nie wszystko, co zasiejesz, zobaczysz w pełnym rozkwicie. Nie odbiera to wartości twojej miłości. Ja widzę dobro także wtedy, gdy jego owoce pozostają daleko od ciebie. Wykonaj wiernie swoją część. Nie musisz być właścicielem całego dzieła, aby mieć w nim prawdziwy udział.",
+        "verse": "Pan dał wzrost.",
+        "reference": "1 Kor 3,6"
+    },
+    {
+        "date": "7 lutego",
+        "message": "Zapytaj dziś swoje serce, gdzie szuka skarbu. Czy to, czemu oddajesz najwięcej czasu, przybliża cię do miłości? Nie pytam, aby cię oskarżyć. Chcę zaprosić cię bliżej. Zrób Mi miejsce również w swoich wyborach, nie tylko w słowach modlitwy.",
+        "verse": "Gdzie jest twój skarb, tam będzie i serce twoje.",
+        "reference": "Mt 6,21"
+    },
+    {
+        "date": "8 lutego",
+        "message": "Chcę, aby twoje słowa pomagały wstawać, a nie odbierały nadzieję. Kiedy musisz komuś wskazać błąd, pamiętaj, jak Ja zwracam się do ciebie. Prawda może być stanowcza i pełna szacunku. Nie musisz zawstydzać człowieka, aby zaprosić go do dobra.",
+        "verse": "Życie i śmierć są w mocy języka.",
+        "reference": "Prz 18,21"
+    },
+    {
+        "date": "9 lutego",
+        "message": "Nie odchodź ode Mnie dlatego, że masz pytania. Możesz wypowiedzieć je w Mojej obecności, bez udawania pewności. Ja nie potrzebuję twojej maski. Pragnę spotkać serce, które naprawdę szuka. Przynieś Mi także tę część wiary, która dziś jest słaba i drżąca.",
+        "verse": "Wierzę, Panie! Zaradź memu niedowiarstwu.",
+        "reference": "Mk 9,24"
+    },
+    {
+        "date": "10 lutego",
+        "message": "Wróć do Mnie sercem. Nie zatrzymuj się wyłącznie przy tym, co widać na zewnątrz. Chcę być blisko twoich intencji, lęków i ukrytych pragnień. Tam również potrzebujesz miłości. Pozwól, aby twój powrót zaczął się od prawdy, a nie od kolejnej obietnicy bez spotkania.",
+        "verse": "Nawróćcie się do Mnie całym swym sercem.",
+        "reference": "Jl 2,12"
+    },
+    {
+        "date": "11 lutego",
+        "message": "Jestem blisko człowieka, który cierpi, i zapraszam cię, byś nie omijał go obojętnie. Nie musisz wyjaśniać jego bólu. Możesz posłuchać, przynieść pomoc, uszanować ciszę. Niech twoja obecność będzie delikatna. Miłość potrafi zostać również wtedy, gdy nie znajduje odpowiednich słów.",
+        "verse": "Jeden drugiego brzemiona noście.",
+        "reference": "Ga 6,2"
+    },
+    {
+        "date": "12 lutego",
+        "message": "Zrób dziś coś dobrego tylko z miłości. Nie musisz nikomu opowiadać o swoim geście. Ja widzę serce, z którego wypływa. Pozwól sobie odkryć radość dawania bez oglądania się za pochwałą. Dobro nie traci znaczenia dlatego, że pozostaje ukryte.",
+        "verse": "Ojciec twój, który widzi w ukryciu, odda tobie.",
+        "reference": "Mt 6,4"
+    },
+    {
+        "date": "13 lutego",
+        "message": "Nie musisz wygrać każdego sporu, aby pozostać wierny prawdzie. Oddaj Mi potrzebę ostatniego słowa. Chcę, byś widział w rozmówcy człowieka, nie tylko przeciwnika. Czasem większą odwagą jest zatrzymać gniew niż znaleźć zdanie, które uciszy drugiego i zrani jego serce.",
+        "verse": "Sługa Pana nie powinien się wdawać w kłótnie, ale być łagodnym względem wszystkich.",
+        "reference": "2 Tm 2,24"
+    },
+    {
+        "date": "14 lutego",
+        "message": "Kocham cię również w dniu, w którym szczególnie odczuwasz brak ludzkiej bliskości. Nie mierz swojej wartości tym, czy ktoś wybrał cię na towarzysza życia. Jesteś Mi drogi. Otwórz serce na dobro, które możesz przyjąć i ofiarować, bez porównywania swojej drogi z cudzą.",
+        "verse": "Wszystko niech się dokonuje w miłości.",
+        "reference": "1 Kor 16,14"
+    },
+    {
+        "date": "15 lutego",
+        "message": "Nie pragnę, abyś pozostawał zamknięty w samotności. Wiem, że po rozczarowaniu trudno znów zaufać. Przynieś Mi ten lęk. Możesz ostrożnie szukać dobrej obecności, bez oddawania serca każdemu. Pozwól, by ktoś życzliwy zrobił ku tobie krok — nie musisz zawsze się cofać.",
+        "verse": "Nie jest dobrze, żeby człowiek był sam.",
+        "reference": "Rdz 2,18"
+    },
+    {
+        "date": "16 lutego",
+        "message": "Znam głód, którego nie potrafią nasycić kolejne rzeczy. Nie wstydź się go przede Mną. Pod nim może kryć się pragnienie miłości i odpoczynku. Przyjdź z nim do Mnie. Nie jesteś pustym miejscem, które trzeba bez końca czymś zapełniać. Jesteś sercem zdolnym do spotkania.",
+        "verse": "Życie jego nie zależy od jego mienia.",
+        "reference": "Łk 12,15"
+    },
+    {
+        "date": "17 lutego",
+        "message": "Poproś Mnie o czyste serce, nie o nieskazitelny obraz siebie. Nie musisz ukrywać błędu, aby zachować Moją miłość. Przyjmij prawdę i pozwól jej poprowadzić cię ku naprawie. Ja nie gardzę tobą w chwili skruchy. Przychodzę blisko, gdy przestajesz się zasłaniać.",
+        "verse": "Stwórz, o Boże, we mnie serce czyste.",
+        "reference": "Ps 51,12"
+    },
+    {
+        "date": "18 lutego",
+        "message": "Moje słowo pragnie zamieszkać w twoim życiu, nie tylko na chwilę poruszyć twoje myśli. Zanieś je do dzisiejszej rozmowy i małej decyzji. Nie potrzebujesz wielkiego czynu. Wystarczy, że w jednym miejscu pozwolisz miłości stać się silniejszą od wygody.",
+        "verse": "Każdy, kto słucha tych słów i wypełnia je, podobny jest do człowieka roztropnego.",
+        "reference": "Mt 7,24"
+    },
+    {
+        "date": "19 lutego",
+        "message": "Nie chowaj przede Mną swoich łez. Nie musisz udowadniać, że masz wystarczający powód do smutku. Ja znam twoją drogę od wewnątrz. Przynieś Mi to, co boli, i pozwól sobie przyjąć czyjąś obecność. Nie zostałeś stworzony do samotnego przeżywania każdej rany.",
+        "verse": "Ty policzyłeś moje tułactwo i zebrałeś łzy do swego bukłaka.",
+        "reference": "Ps 56,9"
+    },
+    {
+        "date": "20 lutego",
+        "message": "Ucz się ode Mnie łagodności, która nie udaje, że zło jest dobre. Możesz spokojnie powiedzieć, co cię rani, i chronić swoje serce. Nie proszę o zgodę na krzywdę. Proszę, abyś nie pozwolił jej przemienić twoich słów w narzędzie odwetu.",
+        "verse": "Błogosławieni cisi, albowiem oni na własność posiądą ziemię.",
+        "reference": "Mt 5,5"
+    },
+    {
+        "date": "21 lutego",
+        "message": "Kiedy myśli uciekają podczas modlitwy, wróć do Mnie bez gniewu na siebie. Nie odrzucam twojego spotkania dlatego, że jesteś rozproszony. Przynieś Mi także sprawy, do których ucieka uwaga. Chcę być obecny w twoim prawdziwym życiu, a nie tylko w idealnej ciszy.",
+        "verse": "Trwajcie we Mnie, a Ja będę trwał w was.",
+        "reference": "J 15,4"
+    },
+    {
+        "date": "22 lutego",
+        "message": "Przyjrzyj się owocom tego, co wybierasz. Czy twoje serce staje się bardziej zdolne do miłości, czy coraz bardziej zamknięte? Pytam, ponieważ jesteś Mi drogi. Nie chcę, abyś tracił siebie w przyzwyczajeniach, które obiecują ulgę, a zostawiają cię coraz bardziej samotnym.",
+        "verse": "Po ich owocach poznacie ich.",
+        "reference": "Mt 7,16"
+    },
+    {
+        "date": "23 lutego",
+        "message": "Wiem, że zranione serce szuka sprawiedliwości. Nie musisz rezygnować z prawdy ani ochrony. Oddaj Mi jednak pragnienie zemsty, zanim zabierze ci resztę pokoju. Twoje życie jest czymś więcej niż odpowiedzią na cudzą krzywdę. Pomogę ci szukać drogi, która nie prowadzi przez odwet.",
+        "verse": "Nikomu złem za zło nie odpłacajcie.",
+        "reference": "Rz 12,17"
+    },
+    {
+        "date": "24 lutego",
+        "message": "Pozwól się dzisiaj pocieszyć. Zbyt długo próbujesz być silny dla wszystkich, ukrywając własne zmęczenie. Ja widzę ciebie także za tą dzielnością. Nie musisz przede Mną niczego podtrzymywać. Możesz przyjść słaby i przyjąć miłość bez natychmiastowego obiecywania, że zaraz znów dasz radę.",
+        "verse": "Jak matka pociesza swoje dziecko, tak Ja was pocieszać będę.",
+        "reference": "Iz 66,13"
+    },
+    {
+        "date": "25 lutego",
+        "message": "Widzę, jak długo trwasz przy dobru, którego owoce jeszcze nie przyszły. Nie jesteś Mi obojętny w tym wysiłku. Odpocznij, przyjmij pomoc, szukaj mądrego rytmu. Wierność nie wymaga, abyś siebie wyniszczał. Pragnę serca oddanego, nie człowieka, który nie pozwala sobie zaczerpnąć sił.",
+        "verse": "Wytrwałości wam potrzeba.",
+        "reference": "Hbr 10,36"
+    },
+    {
+        "date": "26 lutego",
+        "message": "Zanim odmierzysz drugiemu surową miarę, przypomnij sobie Moje miłosierdzie wobec ciebie. Ono nie zwolniło cię z prawdy, ale dało odwagę powrotu. Takiej odwagi potrzebują również inni. Nie zamykaj ich w przeszłości, jeśli szczerze próbują odpowiedzieć na dobro.",
+        "verse": "Miłosierdzie odnosi triumf nad sądem.",
+        "reference": "Jk 2,13"
+    },
+    {
+        "date": "27 lutego",
+        "message": "Gdy modlisz się razem z drugim człowiekiem, nie porównuj waszych słów. Ja słyszę każde serce osobno. Możecie przynieść różne troski i pozostać blisko siebie w Mojej obecności. Niech wspólna modlitwa będzie miejscem przyjęcia, nie sprawdzianem, kto potrafi piękniej wyrazić wiarę.",
+        "verse": "Gdzie są dwaj albo trzej zebrani w imię moje.",
+        "reference": "Mt 18,20"
+    },
+    {
+        "date": "28 lutego",
+        "message": "Kończy się miesiąc, ale nie kończy się Moja cierpliwość wobec ciebie. Nie patrz wyłącznie na to, czego nie zdążyłeś zmienić. Zobacz, gdzie nadal wybierasz dobro. Przynieś Mi sprawy otwarte. Możemy iść dalej bez udawania, że wszystko zostało już uporządkowane.",
+        "verse": "Powierz Panu swoją drogę, a On sam będzie działał.",
+        "reference": "Ps 37,5"
+    },
+    {
+        "date": "1 marca",
+        "message": "Przynieś Mi serce, które nauczyło się nie czuć, żeby mniej bolało. Znam rany ukryte pod obojętnością. Nie chcę wyrywać ci osłony siłą. Zapraszam cię do bliskości, w której możesz powoli znów ufać. Twoja zdolność kochania nie musi pozostać zamknięta na zawsze.",
+        "verse": "Dam wam serce nowe.",
+        "reference": "Ez 36,26"
+    },
+    {
+        "date": "2 marca",
+        "message": "Zamknij na chwilę drzwi przed hałasem i przyjdź do Mnie. Nie ma tu nikogo, komu musiałbyś zaimponować. Nie potrzebuję pięknie ułożonej modlitwy. Powiedz Mi prawdę o swoim dniu. Chcę spotkać ciebie, a nie obraz człowieka, którym próbujesz być w cudzych oczach.",
+        "verse": "Ojciec twój, który widzi w ukryciu, odda tobie.",
+        "reference": "Mt 6,6"
+    },
+    {
+        "date": "3 marca",
+        "message": "Nie pozwól, by twoja gorliwość stała się twarda wobec człowieka. Gdy troszczysz się o porządek, pamiętaj również o miłosierdziu. Ja pochylam się nad słabym. Ucz się patrzeć ze Mną, aby to, co nazywasz wiernością, nie zamknęło serca na czyjś ból.",
+        "verse": "Nie przyszedłem powołać sprawiedliwych, ale grzeszników.",
+        "reference": "Mt 9,13"
+    },
+    {
+        "date": "4 marca",
+        "message": "Twoje ciało także należy do historii, z którą przychodzisz do Mnie. Nie traktuj go jak wroga ani jak maszyny bez granic. Jesteś czymś więcej niż swoim wyglądem i swoją sprawnością. Przyjmij własne życie z troską. Nie musisz zasługiwać na czułość doskonałością.",
+        "verse": "Dziękuję Ci, że mnie stworzyłeś tak cudownie.",
+        "reference": "Ps 139,14"
+    },
+    {
+        "date": "5 marca",
+        "message": "Gdy ktoś pokazuje ci błąd, nie chowaj się od razu za obroną. Ja nie przestaję cię kochać, kiedy okazuje się, że potrzebujesz poprawy. Możesz wysłuchać prawdy i odrzucić niesprawiedliwy osąd. Przynieś Mi swoje poruszenie. Razem przyjrzymy się temu, co naprawdę służy twojemu wzrastaniu.",
+        "verse": "Przed upadkiem serce ludzkie się wynosi, lecz pokora poprzedza sławę.",
+        "reference": "Prz 18,12"
+    },
+    {
+        "date": "6 marca",
+        "message": "Chcę twojej wolności, nie życia prowadzonego przymusem przyzwyczajeń. Zobacz, co zaczyna zabierać ci serce. Nie odwracaj wzroku ze wstydu. Przyjdź do Mnie i przyjmij potrzebną pomoc. Powrót do wolności bywa drogą małych decyzji, w których nie musisz pozostawać sam.",
+        "verse": "Ku wolności wyswobodził nas Chrystus.",
+        "reference": "Ga 5,1"
+    },
+    {
+        "date": "7 marca",
+        "message": "Moje miłosierdzie nie kończy się na tobie. Pozwól mu przejść dalej przez twoje spojrzenie i słowa. Kiedy łatwo byłoby wyśmiać czyjąś słabość, zatrzymaj się przy Mnie. Znam tego człowieka głębiej niż jego potknięcie. Nie dokładaj ciężaru tam, gdzie już brakuje siły.",
+        "verse": "Bądźcie miłosierni, jak Ojciec wasz jest miłosierny.",
+        "reference": "Łk 6,36"
+    },
+    {
+        "date": "8 marca",
+        "message": "Zrób dziś miejsce dla głosu, którego inni nie słuchają. Ja nie omijam człowieka dlatego, że mówi cicho lub nieporadnie. Ty również możesz zobaczyć go uważniej. Niech przy tobie nie musi walczyć o prawo do bycia ważnym. Miłość umie zaprosić do rozmowy.",
+        "verse": "Miłujcie się wzajemnie, jak Ja was umiłowałem.",
+        "reference": "J 13,34"
+    },
+    {
+        "date": "9 marca",
+        "message": "Nie oddawaj serca za uznanie, które wymaga od ciebie nieuczciwości. Jesteś Mi zbyt drogi, aby twoje życie mierzyć samym sukcesem. Przyjdź po odwagę, jeśli dobry wybór okaże się kosztowny. Lepiej zachować prawdę w małej rzeczy, niż zgubić siebie pośród wielkich osiągnięć.",
+        "verse": "Cóż bowiem za korzyść odniesie człowiek, choćby cały świat zyskał, a na swej duszy szkodę poniósł?",
+        "reference": "Mt 16,26"
+    },
+    {
+        "date": "10 marca",
+        "message": "W ciszy możesz usłyszeć także to, od czego próbujesz uciec. Nie obawiaj się przyjść z tym do Mnie. Nie zostawię cię samego przed prawdą o twoim sercu. Powiedz, co boli, czego pragniesz, co zagłuszasz. Nasze spotkanie może zacząć się właśnie tam.",
+        "verse": "Na pustyni przemówię do jej serca.",
+        "reference": "Oz 2,16"
+    },
+    {
+        "date": "11 marca",
+        "message": "Znam cenę twojego małego daru. To, co inni ledwo zauważają, może zawierać wiele odwagi i miłości. Nie porównuj się. Ofiaruj to, co możesz dać szczerze, bez pogardy wobec własnych ograniczeń. Ja nie patrzę wyłącznie na to, ile pozostaje w twoich dłoniach.",
+        "verse": "Ta uboga wdowa wrzuciła najwięcej ze wszystkich.",
+        "reference": "Łk 21,3"
+    },
+    {
+        "date": "12 marca",
+        "message": "Nie lękaj się, gdy odkrywasz w sobie pragnienie pochwały. Przynieś Mi je, zamiast udawać, że go nie ma. Chcę uczyć cię miłości coraz bardziej wolnej. Wróć do człowieka, któremu służysz. Niech jego dobro stanie się ważniejsze niż to, jak zostaniesz zapamiętany.",
+        "verse": "Błogosławieni czystego serca, albowiem oni Boga oglądać będą.",
+        "reference": "Mt 5,8"
+    },
+    {
+        "date": "13 marca",
+        "message": "Zatrzymaj przy Mnie odpowiedź, którą już masz na końcu języka. Może potrzebujesz jeszcze usłyszeć drugiego człowieka. Nie każda chwila milczenia jest przegraną. Czasem właśnie w niej dajesz miłości możliwość dojścia do głosu, zanim przemówi zraniona duma.",
+        "verse": "Każdy człowiek winien być chętny do słuchania, nieskory do mówienia, nieskory do gniewu.",
+        "reference": "Jk 1,19"
+    },
+    {
+        "date": "14 marca",
+        "message": "Jeśli dawno ze Mną nie rozmawiałeś, zacznij dzisiaj. Nie stawiam przed tobą rachunku zaniedbanych spotkań. Pragnę twojego powrotu. Możesz przyjść niepewny, bez odpowiednich słów. Wystarczy, że przestaniesz uciekać i pozwolisz Mi być blisko tego, czym naprawdę żyjesz.",
+        "verse": "Kto do Mnie przychodzi, tego nie odrzucę.",
+        "reference": "J 6,37"
+    },
+    {
+        "date": "15 marca",
+        "message": "Widzę małą zmianę, którą sam uznałeś za nieważną. Tym razem wysłuchałeś, powstrzymałeś ostre słowo, wróciłeś po upadku. Nie gardź początkiem dobra. Przynieś go do Mnie z wdzięcznością. Miłość dojrzewa także w krokach tak cichych, że świat ich nie dostrzega.",
+        "verse": "Któż by lekceważył dzień małych początków?",
+        "reference": "Za 4,10"
+    },
+    {
+        "date": "16 marca",
+        "message": "Przynieś Mi swój gniew, zanim stanie się raną w czyimś sercu. Nie musisz zaprzeczać temu, co czujesz. Możesz powiedzieć prawdę o krzywdzie i szukać ochrony. Chcę być blisko także w twoim wzburzeniu, abyś nie musiał odpowiadać bólem na ból.",
+        "verse": "Niech nad waszym gniewem nie zachodzi słońce.",
+        "reference": "Ef 4,26"
+    },
+    {
+        "date": "17 marca",
+        "message": "Nie potrzebuję twojego poniżania siebie. Pragnę skruchy, która otwiera drogę miłości. Uznaj zło, które zrobiłeś, i spójrz na człowieka, który potrzebuje naprawy. Moje miłosierdzie nie jest zaproszeniem do ukrywania winy. Jest siłą, dzięki której możesz stanąć w prawdzie i wrócić.",
+        "verse": "Sercem skruszonym i pokornym Ty, Boże, nie wzgardzisz.",
+        "reference": "Ps 51,19"
+    },
+    {
+        "date": "18 marca",
+        "message": "Wiem, że próbujesz czasem zagłuszyć pragnienie serca czymkolwiek, co na chwilę zajmie myśli. Przyjdź do Mnie z tym pragnieniem. Nie musisz znać jego imienia. Pozwól sobie usiąść i słuchać. Jesteś powołany do głębszej miłości niż nieustanne szukanie kolejnego rozproszenia.",
+        "verse": "Kto pije wodę, którą Ja mu dam, nie będzie pragnął na wieki.",
+        "reference": "J 4,14"
+    },
+    {
+        "date": "19 marca",
+        "message": "Ja widzę ręce, które służą po cichu. Widzę również twoją pracę, gdy nikt nie pamięta podziękować. Nie znika ona z Moich oczu. Niech jednak niewidoczność nie zamknie cię w żalu. Przynieś Mi zmęczenie i pozwól sobie także prosić o wsparcie.",
+        "verse": "Ojciec twój, który widzi w ukryciu, odda tobie.",
+        "reference": "Mt 6,4"
+    },
+    {
+        "date": "20 marca",
+        "message": "Chcesz nowego początku, a jednocześnie boisz się zostawić to, co dobrze znasz. Znam to rozdarcie. Nie musisz rozwiązać go samą siłą obietnicy. Zaproś Mnie do pierwszej konkretnej zmiany. Przygotuj miejsce dla dobra, które od dawna pragnie zakorzenić się w twoim życiu.",
+        "verse": "Uczyńcie miejsce dla Pana.",
+        "reference": "Jr 4,3"
+    },
+    {
+        "date": "21 marca",
+        "message": "Jeśli inni polegają na tobie, niech zobaczą w twojej sile także łagodność. Ja nie przychodzę, aby poniżać słabszych. Pragnę im służyć. Ucz się takiej odpowiedzialności, przy której człowiek nie boi się przyznać do błędu, bo wie, że nie straci swojej godności.",
+        "verse": "Kto by chciał być pierwszym, niech będzie sługą wszystkich.",
+        "reference": "Mk 10,44"
+    },
+    {
+        "date": "22 marca",
+        "message": "Spójrz na Mój krzyż i przynieś Mi ból, którego nie potrafisz wyjaśnić. Nie musisz znajdować pięknych słów dla każdej rany. Możesz po prostu pozostać blisko. A kiedy cierpi drugi człowiek, nie zostawiaj go z samą odpowiedzią. Daj mu również swoją obecność.",
+        "verse": "A Ja, gdy zostanę nad ziemię wywyższony, przyciągnę wszystkich do siebie.",
+        "reference": "J 12,32"
+    },
+    {
+        "date": "23 marca",
+        "message": "Nie mów do siebie z pogardą, której nie chciałbyś ofiarować komuś słabemu. Ja wzywam cię do nawrócenia, nie do nienawiści wobec siebie. Popatrz na błąd uczciwie, lecz pamiętaj, że nadal jesteś kochany. Z takiego miejsca łatwiej podjąć krok ku dobru.",
+        "verse": "Uczcie się ode Mnie, bo jestem cichy i pokornego serca.",
+        "reference": "Mt 11,29"
+    },
+    {
+        "date": "24 marca",
+        "message": "Przed świątecznymi przygotowaniami powierz Mi również swoje relacje. Znam zdania, które nadal bolą, i ciszę między wami. Nie każę ci udawać bliskości. Zapraszam jednak, abyś nie dokładał kolejnej rany. Pozwól, by choć jeden dzisiejszy gest był odpowiedzią miłości, a nie dawnego żalu.",
+        "verse": "Po tym poznają, że jesteście Moimi uczniami, jeśli będziecie się wzajemnie miłować.",
+        "reference": "J 13,35"
+    },
+    {
+        "date": "25 marca",
+        "message": "Pochylam się nad człowiekiem i zapraszam cię, abyś uczył się tego ode Mnie. Miłość nie boi się zwyczajnej służby. Dziś może poprosić cię o czas, cierpliwość, drobną rezygnację z wygody. Nie szukaj wielkości daleko. Spotkasz Mnie także przy czyjejś prostej potrzebie.",
+        "verse": "Nie ma większej miłości niż ta, gdy ktoś życie oddaje za przyjaciół.",
+        "reference": "J 15,13"
+    },
+    {
+        "date": "26 marca",
+        "message": "Znam noc, w której serce woła pośród lęku. Nie jesteś Mi obcy w swoim cierpieniu. Możesz przynieść Mi je bez udawania odwagi. Trzymaj się dobra, które jest blisko, i przyjmij pomoc. Twoja droga przez ciemność nie musi być drogą samotną.",
+        "verse": "Choćbym chodził ciemną doliną, zła się nie ulęknę.",
+        "reference": "Ps 23,4"
+    },
+    {
+        "date": "27 marca",
+        "message": "Trwaj przy Mnie również wtedy, gdy odpowiedź nie przychodzi. Cisza jest trudna, wiem. Nie wymagam, abyś ją wypełniał pewnością, której nie masz. Przynieś Mi swoje czekanie. Nawet słabe westchnienie nadziei może być dziś twoim sposobem pozostania blisko Mojego Serca.",
+        "verse": "Dobrze jest czekać w milczeniu ratunku od Pana.",
+        "reference": "Lm 3,26"
+    },
+    {
+        "date": "28 marca",
+        "message": "Nie zatrzymuj wzroku wyłącznie na zamkniętym grobie. Ja żyję. Przychodzę do twojego lęku z nadzieją, której śmierć nie potrafi zamknąć. Nie każę ci zapomnieć o łzach. Zapraszam, abyś pośród nich zwrócił się ku Mnie i pozwolił miłości powiedzieć ostatnie słowo.",
+        "verse": "Ja jestem zmartwychwstaniem i życiem.",
+        "reference": "J 11,25"
+    },
+    {
+        "date": "29 marca",
+        "message": "Zanieś Mój pokój tam, dokąd dziś pójdziesz. Nie potrzebujesz wielkiej mowy. Możesz zacząć od cierpliwego słuchania i łagodnej odpowiedzi. Niech człowiek spotkany na twojej drodze otrzyma choć odrobinę dobra, które przyjmujesz ode Mnie. Nasze spotkanie pragnie wydawać owoc także poza modlitwą.",
+        "verse": "Jak Mnie posłał Ojciec, tak i Ja was posyłam.",
+        "reference": "J 20,21"
+    },
+    {
+        "date": "30 marca",
+        "message": "Nie odrzucam cię dlatego, że trudno ci uwierzyć bez widocznego znaku. Znam twoje pytania. Przyjdź z nimi bliżej, zamiast zostawać sam w niepewności. Pragnę spotkać twoje prawdziwe serce. Zaufanie może wzrastać powoli, podtrzymywane modlitwą, szukaniem i pamięcią o otrzymanym dobru.",
+        "verse": "Błogosławieni, którzy nie widzieli, a uwierzyli.",
+        "reference": "J 20,29"
+    },
+    {
+        "date": "31 marca",
+        "message": "Nie musisz powtarzać każdej reakcji, którą znasz z przeszłości. W Mojej łasce jest miejsce na nowy początek. Dziś możesz odpowiedzieć inaczej: poprosić zamiast oskarżać, słuchać zamiast ranić. Przynieś Mi swój wysiłek. Przemiana serca rodzi się również w tych małych wyborach.",
+        "verse": "Jeżeli więc ktoś pozostaje w Chrystusie, jest nowym stworzeniem.",
+        "reference": "2 Kor 5,17"
+    },
+    {
+        "date": "1 kwietnia",
+        "message": "Pragnę twojej radości, ale nie tej kupionej czyimś zawstydzeniem. Gdy żartujesz, pamiętaj o sercu człowieka obok. Jest Mi drogie tak samo jak twoje. Pozwól, by śmiech was przybliżał. Jeśli zraniłeś, nie bój się przeprosić — miłość potrafi przyznać, że przekroczyła granicę.",
+        "verse": "Żyjąc prawdziwie w miłości, sprawmy, by wszystko rosło ku Temu, który jest Głową – ku Chrystusowi.",
+        "reference": "Ef 4,15"
+    },
+    {
+        "date": "2 kwietnia",
+        "message": "Ten zwyczajny dzień także możesz przeżyć ze Mną. Nie czekaj na niezwykłe wydarzenie, aby otworzyć serce na wdzięczność. Jestem blisko twoich prostych chwil. Zauważ dobro, które dziś otrzymujesz. Nie musi być wielkie, aby przypomnieć ci, że życie zawiera więcej niż same troski.",
+        "verse": "To jest dzień, który dał nam Pan.",
+        "reference": "Ps 118,24"
+    },
+    {
+        "date": "3 kwietnia",
+        "message": "Nie przyspieszaj każdego wzrostu lękiem. Ziarno potrzebuje czasu w ukryciu, a twoje serce potrzebuje cierpliwości. Dbaj o to, co dobre, i przynoś Mi swoje oczekiwanie. Nie wszystko, czego jeszcze nie widzisz, jest stracone. Naucz się pozostawać wierny także bez natychmiastowego owocu.",
+        "verse": "Ziarno wzrasta, a on sam nie wie jak.",
+        "reference": "Mk 4,27"
+    },
+    {
+        "date": "4 kwietnia",
+        "message": "Mój pokój nie wymaga, abyś najpierw rozwiązał wszystkie sprawy. Możesz przyjść do Mnie z życiem nadal pełnym pytań. Oddaj Mi to, czego nie uniesiesz dziś sam. Nie obiecuję drogi bez trudu. Pragnę być z tobą pośród niego, bliżej niż twój niepokój.",
+        "verse": "Pokój zostawiam wam, pokój mój daję wam.",
+        "reference": "J 14,27"
+    },
+    {
+        "date": "5 kwietnia",
+        "message": "Zatrzymaj się przy budzącym się życiu. Pozwól, aby wdzięczność otworzyła twoje serce także na troskę. To, co otrzymujesz, nie jest wyłącznie twoją własnością. Niech twoja miłość do Mnie dotyka również sposobu, w jaki obchodzisz się ze stworzeniem i wspólnym domem ludzi.",
+        "verse": "Jak liczne są dzieła Twoje, Panie! Ty wszystko mądrze uczyniłeś.",
+        "reference": "Ps 104,24"
+    },
+    {
+        "date": "6 kwietnia",
+        "message": "Przyjmij miłosierdzie i ruszaj ku dobru. Nie chcę zatrzymać cię na zawsze przy pamięci o upadku. Chcę, abyś żył inaczej, coraz bardziej wolny do miłości. Dziś masz przed sobą mały wybór. Podejmij go ze Mną, zamiast czekać, aż poczujesz się całkiem bez winy.",
+        "verse": "Nie potępiam cię. Idź i odtąd już nie grzesz.",
+        "reference": "J 8,11"
+    },
+    {
+        "date": "7 kwietnia",
+        "message": "Kiedy brakuje ci sił, nie stajesz się mniej godny miłości. Ja nie odsuwam się od ciebie w chorobie i bezradności. Przyjmij troskę, której potrzebujesz. Nie musisz zasłużyć na nią dalszym wysiłkiem. Pozwól komuś być blisko, a Mnie powierz lęk o swoje jutro.",
+        "verse": "Dziękuję Ci, że mnie stworzyłeś tak cudownie.",
+        "reference": "Ps 139,14"
+    },
+    {
+        "date": "8 kwietnia",
+        "message": "Nie oddawaj swoich słów wiadomościom, których prawdziwości nie znasz. Ja zapraszam cię do życia w prawdzie, także wtedy, gdy łatwiej byłoby podzielić cudze oburzenie. Zatrzymaj pośpiech. Człowiek, o którym mówisz, ma serce i godność, nawet jeśli pozostaje dla ciebie tylko odległym imieniem.",
+        "verse": "Rozważny zważa na swe kroki.",
+        "reference": "Prz 14,15"
+    },
+    {
+        "date": "9 kwietnia",
+        "message": "Nie musisz mówić o Mnie głośniej, niż kochasz ludzi. Pozwól, aby twoja wiara znalazła odbicie w cierpliwości i uczciwości. Ja pragnę działać także przez twoje proste dobro. Jedna łagodna odpowiedź może otworzyć serce, które zamknęłoby się przed kolejną surową przemową.",
+        "verse": "Tak niech świeci wasze światło przed ludźmi.",
+        "reference": "Mt 5,16"
+    },
+    {
+        "date": "10 kwietnia",
+        "message": "Pośród wielu głosów szukaj tego, co prowadzi ku prawdzie i miłości. Nie każdy głos wzbudzający lęk mówi w Moim imieniu. Zatrzymaj się przy Ewangelii i pozwól sobie rozeznawać. Chcę twojego zaufania, nie ślepego pośpiechu, w którym oddajesz komuś sumienie.",
+        "verse": "Moje owce słuchają Mego głosu.",
+        "reference": "J 10,27"
+    },
+    {
+        "date": "11 kwietnia",
+        "message": "Pamiętasz ulgę, gdy nie zostałeś odrzucony po swoim błędzie? Pozwól, by ta pamięć uczyniła cię bardziej miłosiernym. Ja nadal szukam zagubionego człowieka. Nie zamykaj go w jednej chwili jego życia. Możesz domagać się prawdy i jednocześnie pragnąć jego powrotu do dobra.",
+        "verse": "Błogosławieni miłosierni, albowiem oni miłosierdzia dostąpią.",
+        "reference": "Mt 5,7"
+    },
+    {
+        "date": "12 kwietnia",
+        "message": "Nie musisz być najmądrzejszy w każdym spotkaniu. Ja nie mierzę twojej wartości tym, ilu ludzi przekonasz do swojego zdania. Otwórz się na słuchanie. Czasem potrzebne światło przychodzi przez kogoś, kogo dotąd pomijałeś. Pokora pomaga zobaczyć dar bez pytania, czy pasuje do twoich oczekiwań.",
+        "verse": "Mądry niech słucha i pomnaża naukę.",
+        "reference": "Prz 1,5"
+    },
+    {
+        "date": "13 kwietnia",
+        "message": "Złożyłem w tobie możliwości, których nie musisz porównywać z cudzymi. Twoja cierpliwość, uważność czy cicha wytrwałość także mogą służyć miłości. Nie gardź nimi. Przynieś Mi to, co potrafisz, i zapytaj, komu możesz dziś pomóc. Dar wzrasta, gdy przestajesz go chować z lęku.",
+        "verse": "Każdy otrzymuje własny dar.",
+        "reference": "1 Kor 7,7"
+    },
+    {
+        "date": "14 kwietnia",
+        "message": "Nie czekaj, aż twój początek będzie wielki. Wiele dobra zaczyna się od małego kroku podjętego z ufnością. Ofiaruj Mi ten krok. Nie musisz jeszcze widzieć całego drzewa, aby zasadzić ziarno. Dziś wystarczy, że nie odrzucisz dobra dlatego, że wydaje się skromne.",
+        "verse": "Królestwo Boże podobne jest do ziarnka gorczycy.",
+        "reference": "Mt 13,31"
+    },
+    {
+        "date": "15 kwietnia",
+        "message": "Ja widzę więcej niż zewnętrzny obraz człowieka. Dlatego proszę, abyś nie zamykał jego historii w pierwszym wrażeniu. Daj miejsce rozmowie. Może za milczeniem ukrywa się ból, a za nieporadnością wielki wysiłek. Uważne serce potrafi dostrzec to, czego pośpieszny osąd nie zauważy.",
+        "verse": "Nie sądźcie z zewnętrznych pozorów, lecz wydajcie sąd sprawiedliwy.",
+        "reference": "J 7,24"
+    },
+    {
+        "date": "16 kwietnia",
+        "message": "Nie bój się iść dalej po błędzie. Możesz zabrać z niego naukę, nie zabierając pogardy wobec siebie. Ja nadal zapraszam cię do życia. Przyjmij pomoc, jeśli jej potrzebujesz, i postaw kolejny krok. Twoja historia nie musi krążyć bez końca wokół miejsca, w którym upadłeś.",
+        "verse": "Choćbyś upadł, nie zostaniesz odrzucony.",
+        "reference": "Ps 37,24"
+    },
+    {
+        "date": "17 kwietnia",
+        "message": "Gdy przyjaciel powierza ci swoją słabość, nie spiesz się z naprawianiem całego jego życia. Przypomnij sobie, jak sam potrzebujesz wysłuchania. Bądź obok z miłością. Ja nie żądam od ciebie wszystkich odpowiedzi. Możesz stać się dla niego znakiem obecności, która nie ucieka od trudnej prawdy.",
+        "verse": "Biada samotnemu, gdy upadnie, a nie ma drugiego, który by go podniósł.",
+        "reference": "Koh 4,10"
+    },
+    {
+        "date": "18 kwietnia",
+        "message": "Przyjdź do Mnie odpocząć od wymagań, które nie pozwalają ci zaczerpnąć oddechu. Nie jesteś zadaniem, które trzeba bez końca poprawiać. Jesteś człowiekiem, którego kocham. Zobacz swoją granicę bez wstydu. Nie każda odmowa dalszej pracy jest niewiernością; czasem jest przyjęciem prawdy o sobie.",
+        "verse": "Pójdźcie do Mnie wszyscy, którzy jesteście spracowani i obciążeni, a Ja was pokrzepię.",
+        "reference": "Mt 11,28"
+    },
+    {
+        "date": "19 kwietnia",
+        "message": "Nie smuć się, jeśli nie zobaczysz wszystkich owoców dobra, które zasiałeś. Miłość nie staje się daremna dlatego, że jej dalszy ciąg pozostaje ukryty. Ja znam twój wysiłek. Pozwól innym podjąć to, co rozpocząłeś. Nie musisz zatrzymać dzieła przy sobie, aby miało sens.",
+        "verse": "Jeden sieje, a drugi zbiera.",
+        "reference": "J 4,37"
+    },
+    {
+        "date": "20 kwietnia",
+        "message": "Przyjmij dzisiejsze dobro bez lęku, że musisz natychmiast za nie zapłacić. Ucz się wdzięczności, która potrafi po prostu powiedzieć: dziękuję. Także w naszej relacji możesz przyjmować. Moja miłość nie jest nagrodą dla tych, którzy nauczyli się nie potrzebować niczego.",
+        "verse": "Każdy dobry dar pochodzi z góry.",
+        "reference": "Jk 1,17"
+    },
+    {
+        "date": "21 kwietnia",
+        "message": "Zapytaj, czy to, po co sięgasz, pomaga ci być wolnym. Nie wszystko, co dostępne, prowadzi ku życiu. Nie mówię tego, aby odebrać ci radość. Jesteś Mi drogi i pragnę twojego dobra. Przynieś Mi przywiązanie, które coraz trudniej ci odłożyć.",
+        "verse": "Wszystko mi wolno, ale nie wszystko przynosi korzyść.",
+        "reference": "1 Kor 6,12"
+    },
+    {
+        "date": "22 kwietnia",
+        "message": "Spójrz na świat z wdzięcznością, nie tylko z pragnieniem posiadania. Przez twoje dłonie przechodzą dary, z których będą korzystać także inni. Niech miłość do Mnie stanie się troską o to, co kruche. Nawet mały gest odpowiedzialności może wyrażać serce, które przestaje żyć wyłącznie dla siebie.",
+        "verse": "Niebiosa głoszą chwałę Boga.",
+        "reference": "Ps 19,2"
+    },
+    {
+        "date": "23 kwietnia",
+        "message": "Wieczorem przynieś Mi jedną rozmowę z tego dnia. Tę, która cię ucieszyła, albo tę, którą chciałbyś przeżyć inaczej. Nie zamieniaj naszego spotkania w surowy sąd nad sobą. Pozwól Mi być blisko twojej wdzięczności i skruchy. Jutro znów możesz uczyć się kochać.",
+        "verse": "Trwajcie w modlitwie.",
+        "reference": "Kol 4,2"
+    },
+    {
+        "date": "24 kwietnia",
+        "message": "Zostaw Mi to, czego nie wiesz o cudzym sercu. Nie musisz dopowiadać złych intencji do każdego trudnego zdarzenia. Zapytaj, zanim osądzisz. Ja znam także twoje nieporadne gesty i wiem, że nie zawsze mówią całą prawdę o tym, kim jesteś.",
+        "verse": "Nie sądźcie, abyście nie byli sądzeni.",
+        "reference": "Mt 7,1"
+    },
+    {
+        "date": "25 kwietnia",
+        "message": "Wiem, że poprzednie rozczarowanie nadal powstrzymuje cię przed nową próbą. Przynieś Mi tę pamięć. Nie proszę, byś stał się nieostrożny, lecz byś nie zamknął wszystkich drzwi ze strachu. Możesz szukać mądrzej i iść powoli. Twoja droga nie skończyła się na tamtym niepowodzeniu.",
+        "verse": "Wypłyń na głębię.",
+        "reference": "Łk 5,4"
+    },
+    {
+        "date": "26 kwietnia",
+        "message": "Trwaj przy nadziei także w małych rzeczach. Wstań, przyjmij posiłek, odezwij się do życzliwego człowieka. Nie musisz czuć wielkiej siły, aby odpowiadać na dar życia. Ja jestem blisko również takiego dnia. Przynieś Mi swoją kruchą wierność — jest dla Mnie cenna.",
+        "verse": "W ucisku bądźcie cierpliwi.",
+        "reference": "Rz 12,12"
+    },
+    {
+        "date": "27 kwietnia",
+        "message": "Nie szukaj Mnie wyłącznie w tym, co uroczyste i podziwiane. Jestem blisko także zwyczajnej służby, której nikt nie chce podjąć. Zrób to, co możesz, z wolnego serca. A gdy zabraknie sił, powiedz prawdę. Miłość nie wymaga, abyś ukrywał zmęczenie pod narastającym żalem.",
+        "verse": "Największy z was niech będzie waszym sługą.",
+        "reference": "Mt 23,11"
+    },
+    {
+        "date": "28 kwietnia",
+        "message": "Pozwól, abym uczył cię spokojnej obecności w napiętej rozmowie. Nie musisz odpowiadać podniesionym głosem na każdy niepokój. Wróć na chwilę myślą do Mnie. Nawet jedno zdanie wypowiedziane bez pogardy może zostawić miejsce na spotkanie tam, gdzie zaczynał się już tylko spór.",
+        "verse": "Niech wasza łagodność będzie znana wszystkim ludziom.",
+        "reference": "Flp 4,5"
+    },
+    {
+        "date": "29 kwietnia",
+        "message": "Nie kocham cię dopiero od chwili, w której stajesz się lepszy. Moja miłość zaprasza cię do przemiany już teraz. Przyjmij ją ze swoimi pytaniami i niedokończoną drogą. Niech ona uczy cię podobnej cierpliwości wobec ludzi, którzy również jeszcze nie umieją wszystkiego.",
+        "verse": "My miłujemy [Boga], ponieważ On pierwszy nas umiłował.",
+        "reference": "1 J 4,19"
+    },
+    {
+        "date": "30 kwietnia",
+        "message": "Usiądź ze Mną na końcu tego miesiąca. Nie musisz przynosić samych sukcesów. Opowiedz Mi o zmęczeniu, wdzięczności i o tym, czego nadal nie rozumiesz. Chcę być blisko całej twojej drogi. Pozwól sobie odpocząć, zanim znów zaczniesz wymagać od siebie następnego kroku.",
+        "verse": "Wróć, moja duszo, do swego spokoju.",
+        "reference": "Ps 116,7"
+    },
+    {
+        "date": "1 maja",
+        "message": "Widzę pracę, której nikt nie nazywa osiągnięciem. Twoją opiekę, cierpliwe przygotowania, troskę powtarzaną każdego dnia. Nie jest dla Mnie niewidoczna. Ofiaruj Mi ją, ale nie zapominaj, że sam również potrzebujesz odpoczynku. Kocham ciebie, nie tylko dobro, które potrafisz wykonać dla innych.",
+        "verse": "Cokolwiek czynicie, z serca czyńcie dla Pana.",
+        "reference": "Kol 3,23"
+    },
+    {
+        "date": "2 maja",
+        "message": "Nie musisz zasłużyć na każdą spokojną chwilę. Możesz po prostu być, zachwycić się dniem i spotkać człowieka bez pośpiechu. Ja również pragnę twojej obecności, nie tylko twoich zadań. Odpocznij od udowadniania. W miłości jest miejsce na czas, którego nie przelicza się na rezultat.",
+        "verse": "To jest dzień, który dał nam Pan.",
+        "reference": "Ps 118,24"
+    },
+    {
+        "date": "3 maja",
+        "message": "Powiedz Mi swoje „tak” takie, jakie potrafisz wypowiedzieć dzisiaj. Może jest ciche i pełne obaw. Nie gardzę nim. Nie czekaj na serce pozbawione wszelkiego lęku. Przyjdź z tym, które masz, i pozwól, abym towarzyszył ci w uczeniu się zaufania.",
+        "verse": "Oto Ja służebnica Pańska, niech Mi się stanie według słowa Twego.",
+        "reference": "Łk 1,38"
+    },
+    {
+        "date": "4 maja",
+        "message": "Zanim rozpoczniesz pracę, powierz Mi swoje dłonie i intencje. Niech to, co zrobisz, służy człowiekowi, a nie tylko twojemu uznaniu. Jestem blisko także pośród zwykłych obowiązków. Nie musisz wychodzić poza codzienność, aby uczyć się ofiarować Mi życie.",
+        "verse": "Powierz Panu swe dzieło, a spełnią się twoje zamiary.",
+        "reference": "Prz 16,3"
+    },
+    {
+        "date": "5 maja",
+        "message": "Nie lekceważ dobra, które wnosisz spokojnie i bez rozgłosu. Twoja uczciwość może zmienić więcej, niż widzisz. Ja zapraszam cię, abyś był wierny tam, gdzie jesteś. Nie potrzebujesz wielkiej sceny. Serce otwarte na miłość potrafi nadać smak nawet zwyczajnemu spotkaniu.",
+        "verse": "Wy jesteście solą ziemi.",
+        "reference": "Mt 5,13"
+    },
+    {
+        "date": "6 maja",
+        "message": "Nie proszę, abyś w imię miłości zamykał oczy na prawdę. Ja kocham człowieka, którego chcę wyzwolić z kłamstwa. Ty również możesz stawiać granice i oczekiwać odpowiedzialności. Przynieś Mi lęk, że utracisz bliskość, jeśli powiesz szczerze o tym, co cię rani.",
+        "verse": "Miłość wszystko przetrzyma.",
+        "reference": "1 Kor 13,7"
+    },
+    {
+        "date": "7 maja",
+        "message": "Przypomnij sobie chwilę, gdy otrzymałeś pomoc w odpowiednim czasie. Nie po to, by żądać dziś takiego samego rozwiązania, lecz by nie zamykać się w samotności. Ja znam twoją obecną troskę. Przynieś Mi ją i pozwól ludziom, którym ufasz, być blisko.",
+        "verse": "Pan jest moją mocą i tarczą.",
+        "reference": "Ps 28,7"
+    },
+    {
+        "date": "8 maja",
+        "message": "Oddaj Mi potrzebę pokazania, że zawsze masz rację. Twoje serce może służyć pokojowi także wtedy, gdy nie wypowie każdej trafnej uwagi. Pytaj o dobro człowieka, nie tylko o zwycięstwo w rozmowie. Miłość potrafi rozpoznać, kiedy mówić, a kiedy cierpliwie zaczekać.",
+        "verse": "Starajmy się o to, co służy sprawie pokoju i wzajemnemu zbudowaniu.",
+        "reference": "Rz 14,19"
+    },
+    {
+        "date": "9 maja",
+        "message": "Nie wszystko, co dobre, będzie podobne do ciebie. Pozwól, aby różnorodność stworzenia obudziła w tobie wdzięczność, nie lęk. Ja nie uczę cię miłości wyłącznie do tego, co znajome. Otwórz oczy. Możesz przyjąć dar, którego sam nigdy byś nie wymyślił.",
+        "verse": "Jak liczne są dzieła Twoje, Panie! Ty wszystko mądrze uczyniłeś.",
+        "reference": "Ps 104,24"
+    },
+    {
+        "date": "10 maja",
+        "message": "Gdy zmieniają się twoje okoliczności, wróć do Mnie. Nie musisz odzyskać dawnego życia, aby nadal iść drogą miłości. Możesz szukać jej nowego kształtu w tym, co jest teraz. Moja wierność nie należy tylko do twoich dobrych wspomnień. Jest zaproszeniem również na dzisiaj.",
+        "verse": "Jezus Chrystus – ten sam wczoraj, dziś i na wieki.",
+        "reference": "Hbr 13,8"
+    },
+    {
+        "date": "11 maja",
+        "message": "Zobacz, czym karmisz serce, kiedy nikt tego nie zauważa. Jeśli wracasz coraz bardziej rozgniewany i zamknięty, zatrzymaj się przy Mnie. Chcę dawać ci słowo, które prowadzi ku życiu. Nie musisz oddawać całej uwagi temu, co nieustannie podsyca lęk i pogardę.",
+        "verse": "Z obfitości serca mówią usta.",
+        "reference": "Łk 6,45"
+    },
+    {
+        "date": "12 maja",
+        "message": "Służ tak, aby drugi człowiek mógł wzrastać, nie tylko coraz bardziej cię potrzebować. Ja pragnę jego wolności, tak jak pragnę twojej. Nie zatrzymuj go przy sobie poczuciem długu. Daj z miłości i pozwól mu stawiać własne kroki, także inne niż twoje.",
+        "verse": "Kto umie mówić, niech przemawia jak słowa Boże; kto pełni posługę, niech czyni to mocą, której Bóg udziela.",
+        "reference": "1 P 4,11"
+    },
+    {
+        "date": "13 maja",
+        "message": "Znam wszystkie trudne zakończenia, które podpowiada ci lęk. Nie musisz przeżywać ich już teraz. Wróć do tego dnia i do Mojej obecności. Powiedz Mi, czego się boisz. Możesz szukać rozsądnej drogi bez oddawania przyszłości najciemniejszym myślom, jakie przychodzą do serca.",
+        "verse": "Niech się nie trwoży serce wasze.",
+        "reference": "J 14,1"
+    },
+    {
+        "date": "14 maja",
+        "message": "Nie chowaj swojej winy coraz głębiej ze strachu przed odrzuceniem. Pragnę, abyś mógł stanąć w prawdzie i przyjąć miłosierdzie. Szukaj także mądrego człowieka, który pomoże ci wrócić do dobra. Nie musisz opowiadać wszystkiego wszystkim, ale nie pozostawaj sam w zamknięciu wstydu.",
+        "verse": "Modlitwa sprawiedliwego ma wielką moc.",
+        "reference": "Jk 5,16"
+    },
+    {
+        "date": "15 maja",
+        "message": "Zatroszcz się dziś o człowieka, którego obecność uznałeś za oczywistą. Ja nie kocham cię jedynie wspomnieniem dawnych spotkań. Zapraszam cię do bliskości każdego dnia. Podobnie twoja miłość potrzebuje małych powrotów: słuchania, czułości, dotrzymanego słowa. Nie odkładaj serca na później.",
+        "verse": "Miłość nigdy nie ustaje.",
+        "reference": "1 Kor 13,8"
+    },
+    {
+        "date": "16 maja",
+        "message": "Kiedy nie potrafisz się modlić, nie uznawaj, że nasze spotkanie jest niemożliwe. Możesz zostać w ciszy. Możesz wypowiedzieć tylko Moje imię. Ja znam również modlitwę, która nie znalazła słów. Nie odwracaj się ode Mnie z powodu zmęczenia — przyjdź właśnie z nim.",
+        "verse": "Duch przychodzi z pomocą naszej słabości, gdy nie umiemy się modlić tak, jak trzeba.",
+        "reference": "Rz 8,26"
+    },
+    {
+        "date": "17 maja",
+        "message": "Proś Mnie szczerze. Nie ukrywaj pragnień za zdaniami, które wydają ci się bardziej właściwe. Chcę spotkać prawdę twojego serca. A potem szukaj i rozeznawaj z otwartością. Zaufanie nie polega na wymuszeniu jednego zakończenia, lecz na pozostaniu blisko także wtedy, gdy droga zaskakuje.",
+        "verse": "Proście, a będzie wam dane.",
+        "reference": "Mt 7,7"
+    },
+    {
+        "date": "18 maja",
+        "message": "Spójrz na swój wysiłek tak, jak Ja na niego patrzę — z prawdą, ale bez pogardy. Możesz dostrzec to, co dobre, i to, co wymaga nauki. Nie musisz umniejszać sobie, by zachować pokorę. Przynieś Mi swoją pracę bez porównywania jej z całą drogą innych.",
+        "verse": "Każdy niech bada własne postępowanie.",
+        "reference": "Ga 6,4"
+    },
+    {
+        "date": "19 maja",
+        "message": "Gdy ktoś płacze obok ciebie, nie uciekaj od jego smutku w szybkie pocieszenia. Ja również znam łzy człowieka. Zostań, wysłuchaj, okaż delikatność. Nie musisz umieć naprawić wszystkiego. Miłość często zaczyna się tam, gdzie przestajesz bać się czyjejś bezradności.",
+        "verse": "Bliski jest Pan skruszonym w sercu.",
+        "reference": "Ps 34,19"
+    },
+    {
+        "date": "20 maja",
+        "message": "Twój czas jest częścią życia, które możesz przeżywać w miłości. Nie mówię tego, abyś zaczął rozliczać każdą minutę. Chcę, byś nie oddawał bezwiednie całych dni temu, co zostawia cię pustym. Wróć do tego, co ważne. Zrób również miejsce na nasze spotkanie.",
+        "verse": "Uważajcie więc pilnie, jak postępujecie, wykorzystując chwilę sposobną.",
+        "reference": "Ef 5,15-16"
+    },
+    {
+        "date": "21 maja",
+        "message": "Nie jesteś odciętą gałęzią, która musi sama stworzyć dla siebie życie. Trwaj przy Mnie. Przynoś Mi swoje decyzje, zmęczenie i nadzieję. Ucz się przyjmować, nie tylko dawać. Owoc miłości nie rodzi się wyłącznie z napiętego wysiłku, lecz także z bliskości i zaufania.",
+        "verse": "Beze Mnie nic nie możecie uczynić.",
+        "reference": "J 15,5"
+    },
+    {
+        "date": "22 maja",
+        "message": "Kochaj człowieka również wtedy, gdy nie jest ci łatwo go polubić. Nie proszę o zgodę na zło ani o udawanie przyjaźni. Proszę, abyś nie odbierał mu godności. Ja widzę serce także po drugiej stronie sporu. Pozwól Mi poszerzać twoje spojrzenie.",
+        "verse": "Jeśli bowiem miłujecie tych, którzy was miłują, cóż za nagrodę mieć będziecie?",
+        "reference": "Mt 5,46"
+    },
+    {
+        "date": "23 maja",
+        "message": "Moja miłość sięga dalej niż krąg ludzi, których rozumiesz. Nie zatrzymuj jej na granicy własnej niechęci. Znasz tylko część cudzej historii. Przynieś Mi swoje uprzedzenia bez ukrywania ich. Chcę uczyć cię serca, które potrafi bronić prawdy i nie przestaje pragnąć dobra człowieka.",
+        "verse": "Tak bowiem Bóg umiłował świat, że Syna swego dał.",
+        "reference": "J 3,16"
+    },
+    {
+        "date": "24 maja",
+        "message": "Nie mów zbyt szybko, że nic dobrego nie może się już wydarzyć. Zmęczenie zawęża spojrzenie, ale nie musi zamknąć całej przyszłości. Powierz Mi to miejsce bez wyjścia. Nie obiecuję spełnienia każdego planu. Zapraszam cię, abyś pozostawił przestrzeń na łaskę i pomoc.",
+        "verse": "U Boga nie ma nic niemożliwego.",
+        "reference": "Łk 1,37"
+    },
+    {
+        "date": "25 maja",
+        "message": "Usłysz dziś człowieka także pod nieporadnością jego słów. Ja znam twoje prośby, które czasem przybierają postać złości lub milczenia. Ucz się podobnej uważności. Nie musisz usprawiedliwiać ranienia, aby zapytać z miłością, co naprawdę boli serce stojące przed tobą.",
+        "verse": "Niech ten, kto ma uszy, słucha.",
+        "reference": "Mt 11,15"
+    },
+    {
+        "date": "26 maja",
+        "message": "Wiem, co przynosi ci dzisiejszy dzień: wdzięczność za matkę, tęsknotę albo ranę, której inni nie rozumieją. Możesz przynieść Mi wszystko. Nie musisz udawać uczucia, którego nie masz. Przyjmij dobro, które jest możliwe, i pozwól sobie być kochanym również tam, gdzie zabrakło ludzkiej czułości.",
+        "verse": "Jak matka pociesza swoje dziecko, tak Ja was pocieszać będę.",
+        "reference": "Iz 66,13"
+    },
+    {
+        "date": "27 maja",
+        "message": "Nie patrz wyłącznie na to, jak wiele brakuje. Przynieś Mi także tę odrobinę dobra, którą możesz ofiarować. Nie musisz sam nakarmić całego świata. Możesz dołączyć swoje dłonie do dłoni innych. Zaufaj, że miłość ma sens również wtedy, gdy zaczyna od niewielu rzeczy.",
+        "verse": "Dajcie im jeść.",
+        "reference": "Łk 9,13"
+    },
+    {
+        "date": "28 maja",
+        "message": "Jeśli nasze spotkanie przyniosło ci pokój, zanieś go dalej. Nie zatrzymuj go tylko dla siebie. Pozwól mu stać się cierpliwością wobec bliskiego i troską przy zwykłej pracy. Wtedy modlitwa nie kończy się wraz z ostatnim słowem. Zaczyna przemieniać sposób, w jaki kochasz.",
+        "verse": "Miłujcie się wzajemnie, jak Ja was umiłowałem.",
+        "reference": "J 13,34"
+    },
+    {
+        "date": "29 maja",
+        "message": "Bądź wobec siebie prawdziwy, ale nie okrutny. Ja nie mówię do ciebie głosem pogardy. Wzywam cię do dobra, bo jesteś kochany, nie dlatego, że przestałeś mieć wartość. Przyjmij odpowiedzialność i potrzebną pomoc. Nie musisz ranić siebie, aby zasłużyć na przemianę.",
+        "verse": "Serce miłosierne jest pełne dobroci.",
+        "reference": "Prz 11,17"
+    },
+    {
+        "date": "30 maja",
+        "message": "Podziękuj Mi dzisiaj za jedno zwyczajne dobro. Nie musisz przekonywać siebie, że wszystko jest łatwe. Wdzięczność może mieszkać obok troski. Zauważ człowieka, chwilę wytchnienia, mały znak bliskości. Pozwól, aby trudny dzień nie odebrał ci pamięci o tym, co otrzymałeś.",
+        "verse": "Łaska moja trwa na wieki.",
+        "reference": "Ps 136,1"
+    },
+    {
+        "date": "31 maja",
+        "message": "Zatrzymaj przy Mnie wspomnienie dobrej chwili z tego miesiąca. Może nikt jej nie zapisał, ale pozostała w twoim sercu. Nie wszystko, co cenne, potrzebuje świadków. Podziękuj za miłość otrzymaną i ofiarowaną. Ja widzę także te ciche spotkania, z których powstaje twoje życie.",
+        "verse": "Każdy dobry dar pochodzi z góry.",
+        "reference": "Jk 1,17"
+    },
+    {
+        "date": "1 czerwca",
+        "message": "Nie pomniejszaj serca dziecka dlatego, że jego troski wydają ci się małe. Ja przyjmuję tych, których świat potrafi odsunąć na bok. Ucz się tej czułości. Słuchaj, nie zawstydzaj, daj poczuć bezpieczeństwo. Człowiek najsłabszy obok ciebie także potrzebuje zobaczyć miłość w twojej obecności.",
+        "verse": "Kto przyjmuje jedno z tych dzieci w imię moje, Mnie przyjmuje.",
+        "reference": "Mk 9,37"
+    },
+    {
+        "date": "2 czerwca",
+        "message": "Nie chowaj dobra z obawy, że sam nie jesteś doskonały. Ja zapraszam cię do służby już na tej drodze, którą idziesz. Możesz pomóc, przyznać się do błędu i nadal być świadkiem miłości. Twoje światło nie musi oślepiać. Wystarczy, że komuś rozjaśni następny krok.",
+        "verse": "Wy jesteście światłem świata.",
+        "reference": "Mt 5,14"
+    },
+    {
+        "date": "3 czerwca",
+        "message": "Zaufaj Mi również wtedy, gdy potrzebujesz czasu na rozeznanie. Nie musisz udawać, że od razu wiesz wszystko. Słuchaj, pytaj, rozważaj. Pragnę być blisko twojego sumienia i poszukiwania. Oddaj Mi lęk przed pomyłką, aby nie odebrał ci odwagi podjęcia odpowiedzialnego kroku.",
+        "verse": "Zaufaj Panu z całego swojego serca, a nie polegaj na swoim rozumie.",
+        "reference": "Prz 3,5"
+    },
+    {
+        "date": "4 czerwca",
+        "message": "Chcę, aby przy tobie człowiek mógł powiedzieć prawdę bez lęku przed upokorzeniem. Takiej łagodności ucz się ode Mnie. Nie oznacza ona rezygnacji z dobra, lecz cierpliwość w prowadzeniu ku niemu. Zanim odpowiesz surowo, przypomnij sobie, jak bardzo sam potrzebujesz miłosierdzia.",
+        "verse": "Uczcie się ode Mnie, bo jestem cichy i pokornego serca.",
+        "reference": "Mt 11,29"
+    },
+    {
+        "date": "5 czerwca",
+        "message": "To, co bierzesz w dłonie, może służyć także komuś po tobie. Nie patrz na świat wyłącznie przez własną potrzebę. Miłość do Mnie może wyrażać się w trosce o stworzenie, oszczędzeniu daru, podzieleniu się nadmiarem. Drobna odpowiedzialność także jest odpowiedzią serca.",
+        "verse": "Jak liczne są dzieła Twoje, Panie! Ty wszystko mądrze uczyniłeś.",
+        "reference": "Ps 104,24"
+    },
+    {
+        "date": "6 czerwca",
+        "message": "Spotkaj się ze Mną, zanim cały dzień wypełnią cudze głosy. Choćby przez krótką chwilę powiedz Mi, czym żyjesz. Nie musisz zaczynać poranka od samotnego dźwigania wszystkiego. Pozwól, aby pamięć o naszej bliskości wracała do ciebie także wtedy, gdy znów pojawi się pośpiech.",
+        "verse": "Odszedł na miejsce pustynne i modlił się tam.",
+        "reference": "Mk 1,35"
+    },
+    {
+        "date": "7 czerwca",
+        "message": "Przynieś Mi ciężar po imieniu. Nie tylko słowo „wszystko”, lecz tę jedną sprawę, która dzisiaj najbardziej odbiera ci oddech. Ja nie zniecierpliwię się twoją troską. Możesz mówić szczerze i przyjmować pomoc. Twoje serce nie musi trzymać całego życia w zaciśniętych dłoniach.",
+        "verse": "Złóż swą troskę na Pana, a On cię podtrzyma.",
+        "reference": "Ps 55,23"
+    },
+    {
+        "date": "8 czerwca",
+        "message": "Nie musisz kupować czyjejś akceptacji kosztem prawdy. Ja znam twoje pragnienie, aby być przyjętym. Przynieś Mi je. Możesz wysłuchać innych i nadal postąpić zgodnie z sumieniem. Nie każda cudza dezaprobata oznacza, że odszedłeś od miłości. Czasem miłość potrzebuje spokojnej odwagi.",
+        "verse": "Jeśli Syn was wyzwoli, będziecie naprawdę wolni.",
+        "reference": "J 8,36"
+    },
+    {
+        "date": "9 czerwca",
+        "message": "Pozwól sobie na radość. Nie musisz czekać, aż zniknie każda troska, aby przyjąć małe dobro. Ja nie pragnę, byś całe życie przeżył z sercem zamkniętym na światło. Uciesz się chwilą, podziel uśmiechem. Radość przyjęta z wdzięcznością może pomóc ci kochać dalej.",
+        "verse": "Radujcie się w Panu zawsze.",
+        "reference": "Flp 4,4"
+    },
+    {
+        "date": "10 czerwca",
+        "message": "Nie czekaj na wielkie stanowisko, aby stać się świadkiem dobra. Ja widzę cię tam, gdzie jesteś dzisiaj. Twoje słowo, uczciwość i gotowość przeproszenia mają znaczenie. Nie musisz pokazywać ludziom bezbłędności. Pokaż, że z Moją łaską można wracać do miłości po własnych potknięciach.",
+        "verse": "Bądź dla wiernych wzorem w mowie, w postępowaniu, w miłości, w wierze i w czystości.",
+        "reference": "1 Tm 4,12"
+    },
+    {
+        "date": "11 czerwca",
+        "message": "Gdy boisz się trudnego spotkania, przyjdź najpierw do Mnie. Powierz Mi słowa, których nie umiesz wypowiedzieć spokojnie. Przygotuj się i zrób to, co należy do ciebie. Nie potrzebujesz pewności wyniku, aby postąpić odważnie. Mogę być blisko również wtedy, gdy twój głos drży.",
+        "verse": "Ja jestem z tobą, dokądkolwiek pójdziesz.",
+        "reference": "Joz 1,9"
+    },
+    {
+        "date": "12 czerwca",
+        "message": "Pośród wielu pragnień zapytaj, które naprawdę prowadzą cię ku miłości. Nie musisz przyjąć każdej okazji. Czasem wybór dobra oznacza pozostawienie miejsca dla tego, co najważniejsze. Przynieś Mi swoje rozdarcie. Chcę pomóc ci szukać serca wolnego, nie ciągle ściganego obawą, że coś cię ominie.",
+        "verse": "Szukajcie wpierw Królestwa Bożego.",
+        "reference": "Mt 6,33"
+    },
+    {
+        "date": "13 czerwca",
+        "message": "Kiedy dzielisz się z miłości, twoje życie nie musi stawać się uboższe. Możesz odkryć bliskość, której nie da się zachować wyłącznie dla siebie. Dawaj jednak z wolnego serca, bez ukrytego rachunku. Ja pragnę spotkania, nie długu, którym przywiążesz do siebie drugiego człowieka.",
+        "verse": "Kto straci swe życie z mego powodu, znajdzie je.",
+        "reference": "Mt 10,39"
+    },
+    {
+        "date": "14 czerwca",
+        "message": "Pozwól Mi oczyścić również twoje pragnienie pomagania. Nie zawsze trzeba stać się niezbędnym, aby naprawdę kochać. Usłysz, czego potrzebuje drugi człowiek, i uszanuj jego odpowiedź. Czasem największym darem będzie pomoc, a czasem pozostawienie mu miejsca na własną decyzję.",
+        "verse": "Więcej szczęścia jest w dawaniu aniżeli w braniu.",
+        "reference": "Dz 20,35"
+    },
+    {
+        "date": "15 czerwca",
+        "message": "Nie odkładaj bez końca dobra, do którego wzywa cię sumienie. Wiem, że boisz się pierwszego zdania i możliwej odpowiedzi. Przynieś Mi ten lęk. Możesz zacząć od małego, uczciwego kroku. Nie musisz od razu rozwiązać całej sprawy, aby przestać przed nią uciekać.",
+        "verse": "Dziś, jeśli głos Jego usłyszycie, nie zatwardzajcie serc waszych.",
+        "reference": "Hbr 3,15"
+    },
+    {
+        "date": "16 czerwca",
+        "message": "Nie porównuj swojego odpoczynku z cudzymi obrazami szczęścia. Ja spotykam cię także blisko domu, w ciszy i prostocie. Twoje życie nie musi wyglądać niezwykle, aby było cenne. Powiedz Mi, czego naprawdę potrzebujesz. Może najpierw potrzebujesz pozwolenia sobie na spokojny oddech.",
+        "verse": "Serce człowieka obmyśla drogę, lecz Pan kieruje jego krokami.",
+        "reference": "Prz 16,9"
+    },
+    {
+        "date": "17 czerwca",
+        "message": "Daj komuś dzisiaj chwilę niepodzielonej obecności. Pamiętaj, że Ja słucham cię nie tylko po to, by zakończyć twoją opowieść. Pragnę twojej bliskości. Ucz się tak spotykać człowieka: bez ciągłego uciekania myślą i bez lęku przed chwilą wspólnego milczenia.",
+        "verse": "Nie ma większej miłości niż ta, gdy ktoś życie oddaje za przyjaciół.",
+        "reference": "J 15,13"
+    },
+    {
+        "date": "18 czerwca",
+        "message": "Nie musisz wybierać między przyznaniem się do rozczarowania a nadzieją. Możesz przynieść Mi jedno i drugie. Ja znam to, co cię zawiodło. Nie zamykaj jednak przed miłością całego jutra. Pozwól sobie przyjąć obecność ludzi, przy których serce znów odważa się ufać.",
+        "verse": "Miłość Boża rozlana jest w naszych sercach.",
+        "reference": "Rz 5,5"
+    },
+    {
+        "date": "19 czerwca",
+        "message": "Wybierz dobro, nawet jeśli nie okaże się najwygodniejszą drogą. Nie zostawiam cię samego w cenie uczciwej decyzji. Przynieś Mi lęk przed stratą i potrzebę uznania. Twoje sumienie jest warte więcej niż chwilowa korzyść, za którą musiałbyś odwrócić wzrok od prawdy.",
+        "verse": "Wąska jest droga, która prowadzi do życia.",
+        "reference": "Mt 7,14"
+    },
+    {
+        "date": "20 czerwca",
+        "message": "Kiedy spotykasz obcego, pamiętaj, że dla Mnie nie jest obcy. Znam jego imię i drogę, której ty jeszcze nie widzisz. Nie musisz od razu wszystkiego rozumieć. Zacznij od szacunku. W otwartym, roztropnym sercu może znaleźć miejsce człowiek, którego inni znają tylko z etykiety.",
+        "verse": "Byłem głodny, a daliście Mi jeść.",
+        "reference": "Mt 25,35"
+    },
+    {
+        "date": "21 czerwca",
+        "message": "Chodź odpocząć. Nie zamieniaj nawet wolnego czasu w wyścig o najpiękniejsze wspomnienia. Ja nie czekam na opowieść o twoich osiągnięciach. Chcę być blisko ciebie. Przyjmij zwykły spacer, ciszę, spokojną rozmowę. Nie każda dobra chwila potrzebuje dowodu, że była wystarczająco niezwykła.",
+        "verse": "Przyjdźcie osobno na pustkowie i wypocznijcie nieco.",
+        "reference": "Mk 6,31"
+    },
+    {
+        "date": "22 czerwca",
+        "message": "Przynieś Mi swoją małą wiarę. Nie odrzucę jej dlatego, że miesza się z pytaniami. Nie musisz udawać pewności, aby wyciągnąć do Mnie rękę. Zrób najbliższy krok w stronę dobra. Zaufanie może wzrastać także w sercu, które nadal uczy się nie uciekać przed lękiem.",
+        "verse": "Wiara góry przenosi.",
+        "reference": "Mt 17,20"
+    },
+    {
+        "date": "23 czerwca",
+        "message": "Znam historię twojej relacji z ojcem — także tę jej część, o której trudno mówić. Dziś możesz przynieść Mi wdzięczność, tęsknotę lub ból. Nie musisz udawać. Twoja godność nie zależy od tego, ile miłości potrafił dać ci człowiek. Jesteś widziany i umiłowany przez Ojca.",
+        "verse": "Popatrzcie, jaką miłością obdarzył nas Ojciec.",
+        "reference": "1 J 3,1"
+    },
+    {
+        "date": "24 czerwca",
+        "message": "Nie zabiegaj o to, aby każde dobro nosiło twoje imię. Pozwól, by służyło człowiekowi. Ja widzę twój udział nawet wtedy, gdy nie zostaniesz wymieniony. Uciesz się czyimś wzrostem. Miłość staje się wolniejsza, gdy nie musi zatrzymywać wszystkich spojrzeń na sobie.",
+        "verse": "Tak niech świeci wasze światło przed ludźmi.",
+        "reference": "Mt 5,16"
+    },
+    {
+        "date": "25 czerwca",
+        "message": "Widzę, że jesteś zmęczony długą drogą. Nie oceniaj w tej chwili całego swojego życia. Oprzyj się na Mnie, odpocznij, przyjmij pomoc. Dobro, któremu służysz, nie wymaga pogardy dla twojej słabości. Chcę, abyś mógł wracać do niego z sercem, które również otrzymuje troskę.",
+        "verse": "Nie ustawajcie w czynieniu dobra.",
+        "reference": "Ga 6,9"
+    },
+    {
+        "date": "26 czerwca",
+        "message": "Oddaj Mi serce takie, jakie jest naprawdę. Nie tylko jego pobożne słowa, lecz także ukryte pragnienia i niepokój. Nie musisz najpierw poprawiać swojej historii. Spotkajmy się w prawdzie. Tam może zacząć się bliskość, której nie da ci najstaranniej przygotowany obraz siebie.",
+        "verse": "Daj mi, synu, swoje serce.",
+        "reference": "Prz 23,26"
+    },
+    {
+        "date": "27 czerwca",
+        "message": "Idź za Mną także w sposobie, w jaki spotykasz ludzi. Nie omijaj słabszego, nie zamieniaj prawdy w narzędzie upokorzenia. Szukaj dobra konkretnego człowieka. Nie musisz dzisiaj znać całej dalszej drogi. Możesz rozpoznać jej kierunek w jednej decyzji podjętej z miłością.",
+        "verse": "Ja jestem drogą.",
+        "reference": "J 14,6"
+    },
+    {
+        "date": "28 czerwca",
+        "message": "Powiedz komuś dobre słowo, zanim zacznie wierzyć, że jego wysiłku nikt nie widzi. Ja znam wartość cichej zachęty. Nie obiecuj mu życia bez porażek. Ofiaruj coś prawdziwego: uwagę, uznanie, gotowość towarzyszenia. Twoje serce może pomóc drugiemu odnaleźć odwagę do następnego kroku.",
+        "verse": "Jak złote jabłka na sprzętach ze srebra jest słowo mówione w czasie właściwym.",
+        "reference": "Prz 25,11"
+    },
+    {
+        "date": "29 czerwca",
+        "message": "Nie zapominaj o tych, którzy współtworzyli dobro razem z tobą. Podziel się wdzięcznością tak samo chętnie, jak przyjmujesz uznanie. Ja widzę każdą cichą służbę, nie tylko widoczny rezultat. Twoja wartość nie maleje, kiedy pozwalasz światłu paść również na pracę innych.",
+        "verse": "Każdy otrzyma nagrodę stosownie do własnego trudu.",
+        "reference": "1 Kor 3,8"
+    },
+    {
+        "date": "30 czerwca",
+        "message": "Przeszliśmy razem kolejne miesiące. Nie wszystko rozumiesz i nie wszystko zostało uzdrowione, ale nadal możesz zwracać ku Mnie serce. Przynieś Mi tę drogę z wdzięcznością i pytaniami. Połowa roku nie jest końcem twojej nadziei. Idźmy dalej — dzień po dniu, w miłości.",
+        "verse": "Ten, który rozpoczął w was dobre dzieło, dokończy je.",
+        "reference": "Flp 1,6"
+    }
+]
